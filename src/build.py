@@ -11,6 +11,11 @@ from content import LANGS, TABS  # noqa: E402
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 BASE = "https://gg-consulting.netlify.app"
+# Freie Bilder (Unsplash-Lizenz), über das Unsplash-CDN eingebunden. Eigene Fotos später in /img ablegen und hier ersetzen.
+IMG = lambda pid, w: f"https://images.unsplash.com/{pid}?auto=format&fit=crop&w={w}&q=60"
+IMG_HERO = "photo-1761507320645-b11a00bfcc34"   # Kabelbündel, heller Hintergrund
+IMG_PROJ = ["photo-1589793463357-5fb813435467",  # Montagelinie
+            "photo-1647427060118-4911c9821b82"]  # orange Industrieroboter
 e = html.escape
 
 CSS = """
@@ -94,6 +99,12 @@ dl.side dt{font-size:13px;text-transform:uppercase;letter-spacing:1px;color:var(
 footer{background:var(--navy);color:#C9D3E2;padding:28px 0;font-size:14px}
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
 footer a{color:#fff;margin-left:12px}
+.hero{display:grid;grid-template-columns:1.25fr 1fr;gap:40px;align-items:center}
+.hero figure{border-radius:var(--r);overflow:hidden;aspect-ratio:4/3;background:var(--soft)}
+.hero img,.fig img{width:100%;height:100%;object-fit:cover}
+.fig{border-radius:var(--r);overflow:hidden;border:1px solid var(--line);background:#fff}
+.fig div{aspect-ratio:16/10;background:var(--soft)}.fig figcaption{padding:12px 16px;font-weight:600;color:var(--navy);font-size:15px}
+@media(max-width:900px){.hero{grid-template-columns:1fr}.hero figure{aspect-ratio:16/9}}
 @media(max-width:900px){.g3,.g4{grid-template-columns:1fr 1fr}ol.steps{grid-template-columns:1fr 1fr}.ct{grid-template-columns:1fr}}
 @media(max-width:600px){body{font-size:16px}.top{height:60px}.brand small{display:none}.top .btn{display:none}
 .g3,.g2,.g4,ol.steps,.row2{grid-template-columns:1fr}.facts{gap:8px}.facts span{font-size:13px;line-height:1.3;display:block}section.panel{padding:36px 0}nav.tabs a{padding:12px 14px}.facts b{font-size:26px}}
@@ -143,6 +154,7 @@ def page(t):
         f'<article class="card{" main" if n == 0 else ""}"><span class="badge">{e(b)}</span><h3>{e(h)}</h3><p>{e(p)}</p></article>'
         for n, (b, h, p) in enumerate(t["projects"]))
     gallery = "".join(f'<div class="tile"><i></i>{e(g)}</div>' for g in t["gallery"])
+    figs = "".join(f'<figure class="fig"><div><img src="{IMG(p, 800)}" loading="lazy" decoding="async" width="800" height="500" alt="{e(c)}"></div><figcaption>{e(c)}</figcaption></figure>' for p, c in zip(IMG_PROJ, t["img_caps"]))
     evcols = "".join(f'<div class="card"><h3>{e(a)}</h3><p>{e(b)}</p></div>' for a, b in t["ev_cols"])
     topics = "".join(f"<option>{e(o)}</option>" for o in t["topics"])
     side = "".join(f"<div><dt>{e(a)}</dt><dd>{e(b)}</dd></div>" for a, b in t["side"])
@@ -192,10 +204,12 @@ def page(t):
 <main id="main">
 
 <section class="panel" id="start"><div class="wrap">
+ <div class="hero"><div>
  <p class="kicker">{e(t["hero_kicker"])}</p>
  <h1>{e(t["hero_h1"])}</h1>
  <p class="lead">{e(t["hero_sub"])}</p>
  <div class="actions"><a class="btn btn-p" href="#kontakt">{e(t["btn_primary"])}</a><a class="btn btn-s" href="#leistungen">{e(t["btn_secondary"])}</a></div>
+ </div><figure><img src="{IMG(IMG_HERO, 900)}" srcset="{IMG(IMG_HERO, 600)} 600w, {IMG(IMG_HERO, 900)} 900w" sizes="(max-width:900px) 100vw, 480px" width="900" height="675" alt="" fetchpriority="high"></figure></div>
  <div class="facts">{facts}</div>
  <div class="band"><h2>{e(t["problem_h"])}</h2><p>{e(t["problem_p"])}</p></div>
  <h2>{e(t["benefits_h"])}</h2>
@@ -231,6 +245,7 @@ def page(t):
  <h2>{e(t["proj_h"])}</h2>
  <p class="intro">{e(t["proj_intro"])}</p>
  <div class="grid g2">{projects}</div>
+ <div class="grid g2" style="margin-top:18px">{figs}</div>
  <h2 class="sub">{e(t["gallery_h"])}</h2>
  <div class="grid g3">{gallery}</div>
 </div></section>
