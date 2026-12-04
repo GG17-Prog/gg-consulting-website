@@ -1,16 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!--
-  sitemap.xml – GG Consulting
-  Listet alle Seiten auf, die Google indexieren soll.
-  Hat deine Seite weitere HTML-Dateien (z. B. impressum.html, datenschutz.html),
-  kopiere einen <url>-Block und trage die Adresse ein.
-  <lastmod> bei jeder inhaltlichen Änderung auf das aktuelle Datum setzen.
--->
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://gg-consulting.netlify.app/</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>1.0</priority>
-  </url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>https://gg-consulting.netlify.app/</loc><lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://gg-consulting.netlify.app/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gg-consulting.netlify.app/en/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gg-consulting.netlify.app/fr/"/></url>
+  <url><loc>https://gg-consulting.netlify.app/en/</loc><lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://gg-consulting.netlify.app/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gg-consulting.netlify.app/en/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gg-consulting.netlify.app/fr/"/></url>
+  <url><loc>https://gg-consulting.netlify.app/fr/</loc><lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://gg-consulting.netlify.app/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gg-consulting.netlify.app/en/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gg-consulting.netlify.app/fr/"/></url>
 </urlset>
