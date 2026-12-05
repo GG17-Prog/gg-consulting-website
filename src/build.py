@@ -75,6 +75,8 @@ blockquote{margin-top:48px;padding:28px;border-radius:var(--r);background:var(--
 blockquote cite{display:block;margin-top:12px;font-size:14px;font-style:normal;color:#C9D3E2}
 h2.sub{font-size:24px;margin:52px 0 18px}
 .va .card{border-top:3px solid var(--navy)}
+.band.rep{background:var(--navy);color:#fff;border-left-color:var(--accent)}.band.rep h2{color:#fff}.band.rep .note{color:#C9D3E2}
+.acc .no ul{list-style:none;margin-top:14px}.acc .no li{padding:6px 0 6px 28px;position:relative;font-size:16px;border-top:1px solid var(--line);color:var(--muted)}.acc .no li:before,.acc .no li:after{content:"";position:absolute;left:6px;top:17px;width:12px;height:2px;background:#B3261E;transform:rotate(45deg)}.acc .no li:after{transform:rotate(-45deg)}
 ol.steps{list-style:none;display:grid;grid-template-columns:repeat(5,1fr);gap:14px;counter-reset:s}
 ol.steps li{counter-increment:s;border-top:3px solid var(--navy);padding-top:12px}
 ol.steps li:before{content:counter(s);font-weight:700;color:var(--accent);font-size:14px}
@@ -119,7 +121,7 @@ ul.pts li:before{content:"";position:absolute;left:2px;top:13px;width:6px;height
 .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}.tags span{font-size:12px;font-weight:700;color:var(--navy);background:var(--soft);border:1px solid var(--line);border-radius:4px;padding:3px 8px}
 .hgcard{background:rgba(255,255,255,.92);backdrop-filter:blur(4px);border:1px solid var(--line);border-radius:10px;padding:14px 16px;box-shadow:0 8px 24px rgba(11,37,69,.12);min-width:300px;max-width:340px}
 .hgcard b{color:var(--navy);font-size:15px}.hgcard small{color:var(--muted);font-size:12px}
-.hgcard .sub{display:block;margin:2px 0 12px}.d8{display:grid;grid-template-columns:repeat(8,1fr);gap:4px;margin-bottom:12px}.d8 .d{font-size:11px;font-weight:700;text-align:center;padding:5px 0;border-radius:4px;background:var(--navy);color:#fff}.d8 .last{background:var(--accent)}.hgcard .st{display:inline-flex;align-items:center;gap:7px;margin-top:10px;font-size:13px;font-weight:700;color:#1E7B4F;background:#EAF5EF;border-radius:999px;padding:5px 11px}.hgcard .st i{width:8px;height:8px;border-radius:50%;background:#1E7B4F}
+.hgcard .sub{display:block;margin:2px 0 12px}.lv{list-style:none;display:grid;gap:6px;margin:2px 0 4px}.lv li{display:flex;gap:10px;align-items:center;font-size:13.5px;color:var(--ink);padding:7px 10px;border:1px solid var(--line);border-radius:7px;background:#fff}.lv li span{flex:none;font-size:11px;font-weight:700;color:#fff;background:var(--navy);border-radius:4px;padding:3px 7px}.lv li:last-child span{background:var(--accent)}.d8{display:grid;grid-template-columns:repeat(8,1fr);gap:4px;margin-bottom:12px}.d8 .d{font-size:11px;font-weight:700;text-align:center;padding:5px 0;border-radius:4px;background:var(--navy);color:#fff}.d8 .last{background:var(--accent)}.hgcard .st{display:inline-flex;align-items:center;gap:7px;margin-top:10px;font-size:13px;font-weight:700;color:#1E7B4F;background:#EAF5EF;border-radius:999px;padding:5px 11px}.hgcard .st i{width:8px;height:8px;border-radius:50%;background:#1E7B4F}
 .hgcard ul{list-style:none;font-size:13px;color:var(--ink)}.hgcard li{padding:2px 0 2px 20px;position:relative}
 .hgcard li:before{content:"";position:absolute;left:3px;top:7px;width:9px;height:5px;border-left:2px solid #1E7B4F;border-bottom:2px solid #1E7B4F;transform:rotate(-45deg)}
 .wf h3{display:flex;gap:10px;align-items:center;font-size:17px}.wf h3 i{width:10px;height:10px;border-radius:2px;background:var(--accent);flex:none}
@@ -148,8 +150,6 @@ LOGO = ('<svg width="38" height="38" viewBox="0 0 38 38" aria-hidden="true"><rec
 def hero_graphic(t):
     g = t["hero_g"]
     dots = "".join(f'<circle cx="{x}" cy="{y}" r="1.4"/>' for x in range(10, 1120, 24) for y in range(10, 520, 24))
-    steps8 = "".join(f'<span class="d{" last" if i == 8 else ""}">D{i}</span>' for i in range(1, 9))
-    checks = "".join(f'<li>{e(g[k])}</li>' for k in ("c1", "c2", "c3"))
     dots = "".join(f'<circle cx="{x}" cy="{y}" r="1.4"/>' for x in range(8, 640, 22) for y in range(8, 540, 22))
     bg = f'''<svg class="hbg" viewBox="0 0 640 540" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
 <defs><radialGradient id="glow" cx="50%" cy="50%" r="60%"><stop offset="0" stop-color="#DCE4EF"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient></defs>
@@ -165,7 +165,8 @@ def hero_graphic(t):
 <text x="108" y="474" font-size="21" font-weight="700" fill="#0B2545">{e(g["tn"])}</text>
 <text x="108" y="496" font-size="15" fill="#5B6677">{e(g["tn_s"])}</text>
 <circle cx="618" cy="330" r="6" fill="#B08D3C"/></svg>'''
-    card = f'''<div class="hgcard" aria-hidden="true"><b>{e(g["card"])}</b><small class="sub">{e(g["sub"])}</small><div class="d8">{steps8}</div><ul>{checks}</ul><span class="st"><i></i>{e(g["foot"])}</span></div>'''
+    levels = "".join(f'<li><span>{e(a)}</span>{e(q)}</li>' for a, q in g["lv"])
+    card = f'''<div class="hgcard" aria-hidden="true"><b>{e(g["card"])}</b><small class="sub">{e(g["sub"])}</small><ol class="lv">{levels}</ol><span class="st"><i></i>{e(g["foot"])}</span></div>'''
     return bg, card
 
 
@@ -205,6 +206,7 @@ def page(t):
     gallery = "".join(f'<div class="card wf"><h3><i></i>{e(a)}</h3><p>{e(d)}</p></div>' for a, d in t["gallery"])
     figs = "".join(f'<figure class="fig"><div><img src="{IMG(p, 800)}" loading="lazy" decoding="async" width="800" height="500" alt="{e(c)}"></div><figcaption>{e(c)}</figcaption></figure>' for p, c in zip(IMG_PROJ, t["img_caps"]))
     hg_bg, hg_card = hero_graphic(t)
+    acc_no = "".join(f"<li>{e(x)}</li>" for x in t["acc_no"])
     va = "".join(f'<div class="card"><span class="badge">{n+1:02d}</span><h3>{e(a)}</h3><p>{e(b)}</p></div>' for n, (a, b) in enumerate(t["va"]))
     evcols = "".join(f'<div class="card"><h3>{e(a)}</h3><p>{e(b)}</p></div>' for a, b in t["ev_cols"])
     topics = "".join(f"<option>{e(o)}</option>" for o in t["topics"])
@@ -266,6 +268,7 @@ def page(t):
  <h2>{e(t["va_h"])}</h2>
  <p class="intro">{e(t["va_lead"])}</p>
  <div class="grid g3 va">{va}</div>
+ <div class="band rep"><h2>{e(t["rep_h"])}</h2><p>{e(t["rep_p"])}</p><p class="note" style="margin-top:10px">{e(t["rep_note"])}</p></div>
  <h2 class="sub">{e(t["benefits_h"])}</h2>
  <div class="grid g3">{benefits}</div>
  <h2 class="sub">{e(t["expertise_h"])}</h2>
@@ -278,6 +281,9 @@ def page(t):
  <h2>{e(t["svc_h"])}</h2>
  <p class="intro">{e(t["svc_intro"])}</p>
  <div class="grid g3">{services}</div>
+ <h2 class="sub">{e(t["acc_h"])}</h2>
+ <p class="intro">{e(t["acc_intro"])}</p>
+ <div class="grid g2 acc"><div class="card no"><h3>{e(t["acc_no_h"])}</h3><ul>{acc_no}</ul></div><div class="card main yes"><h3>{e(t["acc_yes_h"])}</h3>{li_check(t["acc_yes"])}</div></div>
  <h2 class="sub">{e(t["process_h"])}</h2>
  <ol class="steps">{steps}</ol>
  <div class="band"><h2>{e(t["conf_h"])}</h2><p>{e(t["conf_p"])}</p><p style="margin-top:10px">{e(t["conf_p2"])}</p></div>

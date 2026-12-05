@@ -716,3 +716,128 @@ FR["brand_sub"] = "Partenaire qualité des entreprises allemandes en Tunisie"
 DE["hero_g"].update({"sub": "Werk in Tunesien · Bericht auf Deutsch", "foot": "Status: wirksam abgestellt"})
 EN["hero_g"].update({"sub": "Plant in Tunisia · report in German or English", "foot": "Status: effectively resolved"})
 FR["hero_g"].update({"sub": "Usine en Tunisie · rapport en allemand ou français", "foot": "Statut : résolu et vérifié"})
+
+
+# ---------- Neuausrichtung: Kommunikation, akzeptierte Analysen, Anläufe/Krisen ----------
+DE.update({
+    "hero_sub": "Lieferanten-Audits, belastbare Ursachenanalysen und klare Kommunikation zwischen Ihrer Zentrale und dem Werk. Deutschsprachig, schnell und fachlich fundiert.",
+    "hero_g": {"de": "Deutschland", "de_s": "Ihre Zentrale", "tn": "Tunesien", "tn_s": "Ihr Lieferant",
+               "card": "Ursachenanalyse", "sub": "Lieferant in Tunesien · Bericht auf Deutsch",
+               "lv": [("Ebene 1", "Warum ist der Fehler entstanden?"), ("Ebene 2", "Warum wurde er nicht entdeckt?"), ("Ebene 3", "Warum war das im System möglich?")],
+               "foot": "Vom Kunden akzeptiert"},
+    "services": [
+        ("Kernleistung", "Lieferanten-Audit und Lieferantenbetreuung",
+         "Ihr Auge vor Ort: Wir sehen, was im Bericht fehlt, und sorgen für klare Kommunikation zwischen Ihrer Zentrale und dem Werk.",
+         ["Prozess- und Lieferantenaudits vor Ort", "Klare Kommunikationswege zwischen Zentrale, Werk und Lieferant",
+          "Ursachenanalyse auf mehreren Ebenen: Entstehung, Nichtentdeckung, System", "Belastbare Beweise statt Vermutungen",
+          "Prüfung vor Ort, ob Maßnahmen wirklich greifen", "Schneller, klarer Bericht auf Deutsch"]),
+        ("Wenn es darauf ankommt", "Anläufe, Produktänderungen und Krisen",
+         "Dort, wo unser Einsatz am stärksten spürbar ist.",
+         ["Begleitung bei Neuanläufen und Produktänderungen", "Schnelle Präsenz bei Serienfehlern und Eskalationen",
+          "Fehlereingrenzung, damit Ihr Kunde geschützt bleibt", "Wiederaufbau der Kommunikation zwischen Werk und Kunde"]),
+        ("Auf Anfrage", "Fachliche Verstärkung",
+         "Wenn Ihr Lieferant zusätzliche Unterstützung braucht.",
+         ["Bereitstellung von 2 bis 3 Fachingenieuren", "Schwerpunkt Montage, Crimpen, Ultraschallschweißen",
+          "Unterstützung bei 8D-Berichten, damit sie beim deutschen Kunden bestehen", "Einarbeitung des lokalen Teams"]),
+    ],
+    "acc_h": "Analysen, die beim deutschen Kunden bestehen",
+    "acc_intro": "Viele Analysen und 8D-Berichte aus Werken werden vom deutschen Kunden abgelehnt. Unsere Analysen werden in den allermeisten Fällen akzeptiert, weil wir die deutsche Erwartung kennen.",
+    "acc_no_h": "Typische Ablehnungsgründe",
+    "acc_no": ["Fehlende Informationen", "Keine glaubhafte Ursache", "Keine soliden Beweise", "Schwache Korrekturmaßnahmen"],
+    "acc_yes_h": "Unser Ansatz",
+    "acc_yes": ["Vollständige Fakten, sauber strukturiert", "Ursache auf zwei bis drei Ebenen, denn Fehler haben selten nur einen Grund", "Belege aus dem Werk: Daten, Fotos, Messungen", "Maßnahmen, die an der Ursache ansetzen und nachweislich wirken"],
+    "process": [
+        ("Briefing", "Kurzes Gespräch zu Lieferant, Problem und Ziel."),
+        ("Vor Ort", "Wir sehen uns Prozess und Produkt im Werk an."),
+        ("Ursache", "Analyse auf mehreren Ebenen, mit Beweisen."),
+        ("Abstimmung", "Klare Kommunikation zwischen Werk und Ihnen."),
+        ("Bericht", "Schnell, klar und auf Deutsch."),
+    ],
+})
+DE["benefits"][3] = ("Analysen, die überzeugen", "Ursache auf mehreren Ebenen, belegt und vom Kunden akzeptiert.")
+
+EN.update({
+    "hero_sub": "Supplier audits, solid root cause analyses and clear communication between your headquarters and the plant. German-speaking, fast and technically sound.",
+    "hero_g": {"de": "Germany", "de_s": "Your headquarters", "tn": "Tunisia", "tn_s": "Your supplier",
+               "card": "Root cause analysis", "sub": "Supplier in Tunisia · report in German or English",
+               "lv": [("Level 1", "Why did the defect occur?"), ("Level 2", "Why was it not detected?"), ("Level 3", "Why did the system allow it?")],
+               "foot": "Accepted by the customer"},
+    "services": [
+        ("Core service", "Supplier audit and supplier support",
+         "Your eyes on the ground: we see what is missing from the report and keep communication clear between your headquarters and the plant.",
+         ["Process and supplier audits on site", "Clear communication lines between headquarters, plant and supplier",
+          "Multi-level root cause analysis: occurrence, non-detection, system", "Solid evidence instead of assumptions",
+          "On-site check that actions really work", "Fast, clear report"]),
+        ("When it matters", "Launches, product changes and crises",
+         "Where our work makes the biggest difference.",
+         ["Support for new launches and product changes", "Fast presence for serial defects and escalations",
+          "Containment so your customer stays protected", "Restoring communication between plant and customer"]),
+        ("On request", "Specialist reinforcement",
+         "When your supplier needs extra support.",
+         ["2 to 3 specialist engineers available", "Focus on assembly, crimping, ultrasonic welding",
+          "Support with 8D reports so they hold up with German customers", "Training of the local team"]),
+    ],
+    "acc_h": "Analyses that hold up with German customers",
+    "acc_intro": "Many analyses and 8D reports from plants are rejected by German customers. Ours are accepted in the vast majority of cases, because we know what German customers expect.",
+    "acc_no_h": "Typical reasons for rejection",
+    "acc_no": ["Missing information", "No credible root cause", "No solid evidence", "Weak corrective actions"],
+    "acc_yes_h": "Our approach",
+    "acc_yes": ["Complete facts, clearly structured", "Root cause on two to three levels, because defects rarely have one cause", "Evidence from the plant: data, photos, measurements", "Actions that address the root cause and demonstrably work"],
+    "process": [
+        ("Briefing", "Short call about supplier, problem and goal."),
+        ("On site", "We look at process and product in the plant."),
+        ("Root cause", "Multi-level analysis, backed by evidence."),
+        ("Alignment", "Clear communication between plant and you."),
+        ("Report", "Fast, clear and in your language."),
+    ],
+})
+EN["benefits"][3] = ("Analyses that convince", "Root cause on several levels, backed by evidence and accepted by the customer.")
+
+FR.update({
+    "hero_sub": "Audits fournisseurs, analyses de causes solides et communication claire entre votre siège et l'usine. Germanophone, rapide et techniquement fondé.",
+    "hero_g": {"de": "Allemagne", "de_s": "Votre siège", "tn": "Tunisie", "tn_s": "Votre fournisseur",
+               "card": "Analyse des causes", "sub": "Fournisseur en Tunisie · rapport en allemand ou français",
+               "lv": [("Niveau 1", "Pourquoi le défaut est-il apparu ?"), ("Niveau 2", "Pourquoi n'a-t-il pas été détecté ?"), ("Niveau 3", "Pourquoi le système l'a-t-il permis ?")],
+               "foot": "Acceptée par le client"},
+    "services": [
+        ("Service principal", "Audit et suivi fournisseurs",
+         "Vos yeux sur le terrain : nous voyons ce qui manque au rapport et assurons une communication claire entre votre siège et l'usine.",
+         ["Audits process et fournisseurs sur site", "Circuits de communication clairs entre siège, usine et fournisseur",
+          "Analyse des causes sur plusieurs niveaux : apparition, non-détection, système", "Des preuves solides plutôt que des suppositions",
+          "Vérification sur site que les actions sont réellement efficaces", "Rapport rapide et clair"]),
+        ("Quand ça compte", "Démarrages, modifications produit et crises",
+         "Là où notre intervention fait la plus grande différence.",
+         ["Accompagnement des nouveaux démarrages et modifications produit", "Présence rapide en cas de défauts série et d'escalades",
+          "Confinement pour protéger votre client", "Rétablissement de la communication entre usine et client"]),
+        ("Sur demande", "Renfort spécialisé",
+         "Quand votre fournisseur a besoin d'un appui supplémentaire.",
+         ["Mise à disposition de 2 à 3 ingénieurs spécialisés", "Spécialité assemblage, sertissage, soudage par ultrasons",
+          "Appui aux rapports 8D pour qu'ils soient acceptés par les clients allemands", "Formation de l'équipe locale"]),
+    ],
+    "acc_h": "Des analyses acceptées par les clients allemands",
+    "acc_intro": "De nombreuses analyses et rapports 8D d'usines sont rejetés par les clients allemands. Les nôtres sont acceptés dans la grande majorité des cas, car nous connaissons leurs attentes.",
+    "acc_no_h": "Motifs de rejet fréquents",
+    "acc_no": ["Informations manquantes", "Pas de cause racine crédible", "Pas de preuves solides", "Actions correctives faibles"],
+    "acc_yes_h": "Notre approche",
+    "acc_yes": ["Des faits complets, clairement structurés", "La cause sur deux à trois niveaux, car un défaut a rarement une seule cause", "Des preuves de l'usine : données, photos, mesures", "Des actions qui traitent la cause et prouvent leur efficacité"],
+    "process": [
+        ("Briefing", "Échange court sur le fournisseur, le problème et l'objectif."),
+        ("Sur site", "Nous examinons process et produit en usine."),
+        ("Cause racine", "Analyse sur plusieurs niveaux, avec preuves."),
+        ("Coordination", "Communication claire entre l'usine et vous."),
+        ("Rapport", "Rapide, clair et dans votre langue."),
+    ],
+})
+FR["benefits"][3] = ("Des analyses qui convainquent", "La cause sur plusieurs niveaux, prouvée et acceptée par le client.")
+
+
+# ---------- Ruf explizit auf der Startseite ----------
+DE["rep_h"] = "Ein Ruf, der Türen öffnet"
+DE["rep_p"] = "Über viele Jahre habe ich mit hoch angesehenen deutschen Premium-OEMs und Tier-1-Zulieferern zusammengearbeitet. Bei diesen Kunden genieße ich einen ausgezeichneten Ruf, und viele Entscheider kennen mich persönlich. Dieses Vertrauen bringe ich in jedes Mandat ein: Ihr Lieferant hat mit jemandem zu tun, dessen Analysen auf Kundenseite gehört werden."
+DE["rep_note"] = "Kundennamen nennen wir aus Diskretion nicht öffentlich. Referenzen erhalten Sie gern auf Anfrage."
+EN["rep_h"] = "A reputation that opens doors"
+EN["rep_p"] = "For many years I have worked with highly regarded German premium OEMs and tier-1 suppliers. I have an excellent reputation with these customers, and many decision-makers know me personally. I bring this trust to every assignment: your supplier deals with someone whose analyses are heard on the customer side."
+EN["rep_note"] = "For reasons of discretion we do not name clients publicly. References are available on request."
+FR["rep_h"] = "Une réputation qui ouvre des portes"
+FR["rep_p"] = "Depuis de nombreuses années, je travaille avec des constructeurs premium allemands et des équipementiers de rang 1 très réputés. Je bénéficie auprès d'eux d'une excellente réputation, et de nombreux décideurs me connaissent personnellement. J'apporte cette confiance à chaque mission : votre fournisseur a affaire à quelqu'un dont les analyses sont écoutées côté client."
+FR["rep_note"] = "Par discrétion, nous ne citons pas nos clients publiquement. Références disponibles sur demande."
