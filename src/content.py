@@ -710,3 +710,9 @@ for L, txt in [(DE, "Lieferanten- und Prozessaudits im In- und Ausland, mit bele
 DE["brand_sub"] = "Qualitätspartner deutscher Unternehmen in Tunesien"
 EN["brand_sub"] = "Quality partner for German companies in Tunisia"
 FR["brand_sub"] = "Partenaire qualité des entreprises allemandes en Tunisie"
+
+
+# ---------- Hero-Karte: 8D-Fortschritt statt ppm ----------
+DE["hero_g"].update({"sub": "Werk in Tunesien · Bericht auf Deutsch", "foot": "Status: wirksam abgestellt"})
+EN["hero_g"].update({"sub": "Plant in Tunisia · report in German or English", "foot": "Status: effectively resolved"})
+FR["hero_g"].update({"sub": "Usine en Tunisie · rapport en allemand ou français", "foot": "Statut : résolu et vérifié"})

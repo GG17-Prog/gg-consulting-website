@@ -117,9 +117,9 @@ footer a{color:#fff;margin-left:12px}
 ul.pts{list-style:none}ul.pts li{position:relative;padding:3px 0 3px 18px;color:var(--ink);font-size:16px}
 ul.pts li:before{content:"";position:absolute;left:2px;top:13px;width:6px;height:6px;border-radius:50%;background:var(--accent)}
 .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}.tags span{font-size:12px;font-weight:700;color:var(--navy);background:var(--soft);border:1px solid var(--line);border-radius:4px;padding:3px 8px}
-.hgcard{background:rgba(255,255,255,.92);backdrop-filter:blur(4px);border:1px solid var(--line);border-radius:10px;padding:14px 16px;box-shadow:0 8px 24px rgba(11,37,69,.12);max-width:330px}
+.hgcard{background:rgba(255,255,255,.92);backdrop-filter:blur(4px);border:1px solid var(--line);border-radius:10px;padding:14px 16px;box-shadow:0 8px 24px rgba(11,37,69,.12);min-width:300px;max-width:340px}
 .hgcard b{color:var(--navy);font-size:15px}.hgcard small{color:var(--muted);font-size:12px}
-.hgrow{display:flex;gap:14px;align-items:flex-end;margin:8px 0 4px}
+.hgcard .sub{display:block;margin:2px 0 12px}.d8{display:grid;grid-template-columns:repeat(8,1fr);gap:4px;margin-bottom:12px}.d8 .d{font-size:11px;font-weight:700;text-align:center;padding:5px 0;border-radius:4px;background:var(--navy);color:#fff}.d8 .last{background:var(--accent)}.hgcard .st{display:inline-flex;align-items:center;gap:7px;margin-top:10px;font-size:13px;font-weight:700;color:#1E7B4F;background:#EAF5EF;border-radius:999px;padding:5px 11px}.hgcard .st i{width:8px;height:8px;border-radius:50%;background:#1E7B4F}
 .hgcard ul{list-style:none;font-size:13px;color:var(--ink)}.hgcard li{padding:2px 0 2px 20px;position:relative}
 .hgcard li:before{content:"";position:absolute;left:3px;top:7px;width:9px;height:5px;border-left:2px solid #1E7B4F;border-bottom:2px solid #1E7B4F;transform:rotate(-45deg)}
 .wf h3{display:flex;gap:10px;align-items:center;font-size:17px}.wf h3 i{width:10px;height:10px;border-radius:2px;background:var(--accent);flex:none}
@@ -148,8 +148,7 @@ LOGO = ('<svg width="38" height="38" viewBox="0 0 38 38" aria-hidden="true"><rec
 def hero_graphic(t):
     g = t["hero_g"]
     dots = "".join(f'<circle cx="{x}" cy="{y}" r="1.4"/>' for x in range(10, 1120, 24) for y in range(10, 520, 24))
-    bars = "".join(f'<rect x="{6 + i * 22}" y="{58 - h}" width="14" height="{h}" rx="2" fill="{"#B08D3C" if i == 5 else "#0B2545"}" opacity="{1 if i == 5 else 0.9 - i * 0.12:.2f}"/>'
-                   for i, h in enumerate([46, 40, 31, 22, 15, 9]))
+    steps8 = "".join(f'<span class="d{" last" if i == 8 else ""}">D{i}</span>' for i in range(1, 9))
     checks = "".join(f'<li>{e(g[k])}</li>' for k in ("c1", "c2", "c3"))
     dots = "".join(f'<circle cx="{x}" cy="{y}" r="1.4"/>' for x in range(8, 640, 22) for y in range(8, 540, 22))
     bg = f'''<svg class="hbg" viewBox="0 0 640 540" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
@@ -166,7 +165,7 @@ def hero_graphic(t):
 <text x="108" y="474" font-size="21" font-weight="700" fill="#0B2545">{e(g["tn"])}</text>
 <text x="108" y="496" font-size="15" fill="#5B6677">{e(g["tn_s"])}</text>
 <circle cx="618" cy="330" r="6" fill="#B08D3C"/></svg>'''
-    card = f'''<div class="hgcard" aria-hidden="true"><b>{e(g["card"])}</b><div class="hgrow"><svg viewBox="0 0 140 60" width="140" height="60">{bars}</svg><ul>{checks}</ul></div><small>{e(g["ppm"])}</small></div>'''
+    card = f'''<div class="hgcard" aria-hidden="true"><b>{e(g["card"])}</b><small class="sub">{e(g["sub"])}</small><div class="d8">{steps8}</div><ul>{checks}</ul><span class="st"><i></i>{e(g["foot"])}</span></div>'''
     return bg, card
 
 
