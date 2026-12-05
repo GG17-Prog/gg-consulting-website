@@ -664,3 +664,43 @@ for L, txt in [(DE, "Mitwirkung am Integrierten Managementsystem: Qualität, Umw
     L["timeline"][1][3].insert(1, {"de": "Aktive Mitwirkung an der Einführung des Integrierten Managementsystems (IMS) auf Werksebene",
                                    "en": "Active contribution to the plant-level rollout of the integrated management system (IMS)",
                                    "fr": "Participation active au déploiement du système de management intégré (SMI) au niveau usine"}[L["lang"]])
+
+
+# ---------- Audits stärker, Schwerpunkte menschlich ----------
+DE["audits"] = [
+    ("Als Auditor", "Lieferanten- und Prozessaudits im In- und Ausland, darunter bei internationalen Automotive-Zulieferern in Nordafrika. Kritische Abweichungen erkannt, sauber belegt und bis zur nachgewiesenen Abstellung verfolgt."),
+    ("Als Auditierter", "Als QM-Verantwortlicher zahlreiche Kunden-, Zertifizierungs- und interne Audits vorbereitet, begleitet und bestanden, auch ohne Abweichungen. Ich weiß, worauf ein Auditor achtet."),
+]
+EN["audits"] = [
+    ("As auditor", "Supplier and process audits at home and abroad, including at international automotive suppliers in North Africa. Critical nonconformities identified, properly documented and followed up until verified closure."),
+    ("As auditee", "As head of quality, prepared, hosted and passed numerous customer, certification and internal audits, including without findings. I know what an auditor looks for."),
+]
+FR["audits"] = [
+    ("En tant qu'auditeur", "Audits fournisseurs et process en Tunisie et à l'étranger, notamment chez des équipementiers automobiles internationaux en Afrique du Nord. Écarts critiques identifiés, documentés et suivis jusqu'à leur clôture vérifiée."),
+    ("En tant qu'audité", "En tant que responsable qualité, préparation et réussite de nombreux audits clients, de certification et internes, y compris sans écart. Je sais ce qu'un auditeur regarde."),
+]
+DE["str_h"] = "Wie ich arbeite"
+DE["strengths"] = [
+    ("Ich bringe alle an einen Tisch", "Werk, Kunde und Zulieferer: Ich koordiniere in vier Sprachen, führe klare Meetings und halte die Kommunikationswege kurz."),
+    ("Ich entscheide auf Basis von Fakten", "Daten, Ursache, Entscheidung. Auch unter Zeitdruck bleibe ich sachlich und nachvollziehbar."),
+    ("Ich grenze Serienfehler schnell ein", "Betroffene Lose isolieren, Ihren Kunden schützen, dann die Ursache abstellen."),
+    ("Ich bleibe ruhig, wenn es brennt", "In Krisen stelle ich die Kommunikation zwischen Werk und Kunde wieder her und schaffe Vertrauen."),
+]
+EN["str_h"] = "How I work"
+EN["strengths"] = [
+    ("I bring everyone to the table", "Plant, customer and supplier: I coordinate in four languages, run clear meetings and keep communication lines short."),
+    ("I decide based on facts", "Data, root cause, decision. Even under time pressure I stay objective and transparent."),
+    ("I contain serial defects fast", "Isolate affected batches, protect your customer, then eliminate the cause."),
+    ("I stay calm under pressure", "In a crisis I restore communication between plant and customer and rebuild trust."),
+]
+FR["str_h"] = "Ma façon de travailler"
+FR["strengths"] = [
+    ("Je réunis tout le monde autour de la table", "Usine, client et fournisseur : je coordonne en quatre langues, j'anime des réunions claires et je raccourcis les circuits de communication."),
+    ("Je décide sur la base des faits", "Données, cause racine, décision. Même sous pression, je reste factuel et transparent."),
+    ("Je confine vite les défauts série", "Isoler les lots concernés, protéger votre client, puis éliminer la cause."),
+    ("Je garde mon calme en situation de crise", "En crise, je rétablis la communication entre l'usine et le client et je reconstruis la confiance."),
+]
+for L, txt in [(DE, "Lieferanten- und Prozessaudits im In- und Ausland, mit belegten Befunden und Verfolgung bis zur Abstellung."),
+               (EN, "Supplier and process audits at home and abroad, with documented findings followed up until closure."),
+               (FR, "Audits fournisseurs et process en Tunisie et à l'étranger, constats documentés et suivis jusqu'à clôture.")]:
+    L["gallery"][6] = (L["gallery"][6][0], txt)

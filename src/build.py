@@ -127,7 +127,7 @@ ul.pts li:before{content:"";position:absolute;left:2px;top:13px;width:6px;height
 @media(max-width:900px){.bgintro{grid-template-columns:1fr}.g4f{grid-template-columns:1fr 1fr}.g3,.g4{grid-template-columns:1fr 1fr}ol.steps{grid-template-columns:1fr 1fr}.ct{grid-template-columns:1fr}}
 @media(max-width:600px){body{font-size:16px}.top{height:60px}.brand small{display:none}.top .btn{display:none}
 .g3,.g2,.g4,ol.steps,.row2{grid-template-columns:1fr}.facts{gap:8px}.facts span{font-size:13px;line-height:1.3;display:block}section.panel{padding:36px 0}nav.tabs a{padding:12px 14px}.facts b{font-size:26px}}
-@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}.js .rv{opacity:0;transform:translateY(16px);transition:opacity .55s ease,transform .55s ease}.js .rv.in{opacity:1;transform:none}.js section.panel.on{animation:pf .35s ease}@keyframes pf{from{opacity:0}to{opacity:1}}}
 """
 
 JS = """
@@ -135,7 +135,7 @@ JS = """
 for(var i=0;i<ids.length;i++){var p=document.getElementById(ids[i]),t=document.querySelector('nav.tabs a[href="#'+ids[i]+'"]');
 var on=ids[i]===h;p.classList.toggle('on',on);if(on){t.setAttribute('aria-current','page');try{t.scrollIntoView({inline:'center',block:'nearest'})}catch(x){}}else t.removeAttribute('aria-current');}
 setTimeout(function(){window.scrollTo(0,0)},0);}
-document.addEventListener('click',function(ev){var a=ev.target.closest('a[href^="#"]');if(!a)return;var h=a.getAttribute('href').slice(1);if(ids.indexOf(h)<0)return;ev.preventDefault();history.pushState(null,'','#'+h);show();});window.addEventListener('popstate',show);window.addEventListener('hashchange',show);show();
+document.addEventListener('click',function(ev){var a=ev.target.closest('a[href^="#"]');if(!a)return;var h=a.getAttribute('href').slice(1);if(ids.indexOf(h)<0)return;ev.preventDefault();history.pushState(null,'','#'+h);show();});window.addEventListener('popstate',show);window.addEventListener('hashchange',show);show();if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&'IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target);}});},{rootMargin:'0px 0px -8%% 0px'});document.querySelectorAll('.card,.tl>li,.band,.facts>div,.chips,blockquote,ol.steps>li,.hgcard,.fig').forEach(function(el,i){el.classList.add('rv');el.style.transitionDelay=(i%%3)*70+'ms';io.observe(el);});}
 document.querySelectorAll('.langs a').forEach(function(a){a.addEventListener('click',function(){if(location.hash)a.href=a.getAttribute('href')+location.hash;});});
 })();
 """ % str(TABS).replace("'", '"')
@@ -154,7 +154,10 @@ def hero_graphic(t):
     dots = "".join(f'<circle cx="{x}" cy="{y}" r="1.4"/>' for x in range(8, 640, 22) for y in range(8, 540, 22))
     bg = f'''<svg class="hbg" viewBox="0 0 640 540" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
 <defs><radialGradient id="glow" cx="50%" cy="50%" r="60%"><stop offset="0" stop-color="#DCE4EF"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient></defs>
-<rect width="640" height="540" fill="url(#glow)"/><g fill="#C9D3E2">{dots}</g>
+<filter id="fb"><feGaussianBlur stdDeviation="2.2"/></filter>
+<rect width="640" height="540" fill="url(#glow)"/>
+<g filter="url(#fb)" opacity=".5"><g transform="translate(470 108) rotate(-4)"><rect width="96" height="20" fill="#1B1B1B"/><rect y="20" width="96" height="20" fill="#DD0000"/><rect y="40" width="96" height="20" fill="#FFCE00"/></g>
+<g transform="translate(24 380) rotate(3)"><rect width="96" height="62" fill="#E70013"/><circle cx="48" cy="31" r="18" fill="#fff"/><circle cx="50" cy="31" r="13" fill="#E70013"/><circle cx="54" cy="31" r="10.5" fill="#fff"/><path d="M51 31l9.5-3.1-5.9 8.1v-10l5.9 8.1z" fill="#E70013"/></g></g><g fill="#C9D3E2">{dots}</g>
 <path d="M560 62 C 660 200, 640 470, 330 505 S 90 490, 70 478" fill="none" stroke="#B08D3C" stroke-width="3" stroke-dasharray="9 9"/>
 <circle cx="560" cy="62" r="28" fill="#0B2545" opacity=".12"/><circle cx="560" cy="62" r="9" fill="#0B2545"/>
 <circle cx="70" cy="478" r="28" fill="#0B2545" opacity=".12"/><circle cx="70" cy="478" r="9" fill="#0B2545"/>
