@@ -606,3 +606,61 @@ for L, old, new in [(DE, "Fehlervermeidung", "Fehleranalyse und Ursachenabstellu
                     (EN, "Defect prevention", "Failure analysis and root cause elimination"),
                     (FR, "Prévention des défauts", "Analyse de défaillance et élimination des causes")]:
     L["gallery"] = [new if g == old else g for g in L["gallery"]]
+
+
+# ---------- Arbeitsfelder qualitätsbezogen, Hero-Grafik ----------
+DE["gallery"] = [
+    ("Crimp-Qualität", "Schliffbildanalyse, Crimphöhe, Auszugskraft und Werkzeugzustand."),
+    ("Ultraschallschweißen", "Knotenqualität, Abzugsprüfung und Überwachung der Prozessparameter."),
+    ("Löten", "Bewertung von Lötstellen, Prozessparameter und typische Fehlerbilder."),
+    ("Schrumpfprozesse", "Positionierung, Dichtheit und Schrumpfparameter von Schrumpfschläuchen."),
+    ("Elektrische Prüfung", "Auswertung von Prüftisch-Protokollen: Unterbrechung, Kurzschluss, Pseudofehler."),
+    ("Fehleranalyse und Ursachenabstellung", "8D, Ishikawa und 5 Why bis zum Wirksamkeitsnachweis."),
+    ("Prozess- und Auslandsaudits", "Lieferanten- und Prozessaudits vor Ort, im In- und Ausland."),
+    ("Integriertes Managementsystem (IMS)", "Aufbau und Weiterentwicklung von QM-Systemen nach ISO 9001 im IATF-16949-Umfeld."),
+    ("Qualitätsdaten und Kennzahlen", "ppm, Non-Quality-Kosten, Reklamationsquote; KPI-Dashboards und ML-Auswertung."),
+]
+EN["gallery"] = [
+    ("Crimp quality", "Cross-section analysis, crimp height, pull-out force and tool condition."),
+    ("Ultrasonic welding", "Splice quality, peel and pull testing, monitoring of process parameters."),
+    ("Soldering", "Solder joint assessment, process parameters and typical defect patterns."),
+    ("Heat-shrink processes", "Positioning, sealing and shrink parameters of heat-shrink tubing."),
+    ("Electrical testing", "Analysis of test bench reports: opens, shorts, false failures."),
+    ("Failure analysis and root cause elimination", "8D, Ishikawa and 5 Why through to proof of effectiveness."),
+    ("Process audits and audits abroad", "Supplier and process audits on site, at home and abroad."),
+    ("Integrated management system (IMS)", "Building and developing ISO 9001 quality systems in an IATF 16949 environment."),
+    ("Quality data and KPIs", "ppm, cost of non-quality, complaint rate; KPI dashboards and ML analysis."),
+]
+FR["gallery"] = [
+    ("Qualité du sertissage", "Analyse de coupe micrographique, hauteur de sertissage, force d'arrachement et état des outils."),
+    ("Soudage par ultrasons", "Qualité des épissures, essais de pelage et d'arrachement, suivi des paramètres."),
+    ("Brasage", "Évaluation des brasures, paramètres process et défauts typiques."),
+    ("Thermorétraction", "Positionnement, étanchéité et paramètres des gaines thermorétractables."),
+    ("Test électrique", "Analyse des rapports de banc de test : circuits ouverts, courts-circuits, faux rejets."),
+    ("Analyse de défaillance et élimination des causes", "8D, Ishikawa et 5 Pourquoi jusqu'à la preuve d'efficacité."),
+    ("Audits process et à l'étranger", "Audits fournisseurs et process sur site, en Tunisie et à l'étranger."),
+    ("Système de management intégré (SMI)", "Mise en place et évolution de systèmes qualité ISO 9001 en environnement IATF 16949."),
+    ("Données qualité et indicateurs", "ppm, coûts de non-qualité, taux de réclamation ; tableaux de bord KPI et analyse ML."),
+]
+DE["hero_g"] = {"de": "Deutschland", "de_s": "Ihre Zentrale", "tn": "Tunesien", "tn_s": "Ihr Lieferant", "mid": "Wir vor Ort",
+                "card": "Lieferanten-Audit", "ppm": "ppm-Verlauf (Beispiel)", "c1": "Ursache gefunden", "c2": "Maßnahmen umgesetzt", "c3": "Wirksamkeit nachgewiesen"}
+EN["hero_g"] = {"de": "Germany", "de_s": "Your headquarters", "tn": "Tunisia", "tn_s": "Your supplier", "mid": "Us on site",
+                "card": "Supplier audit", "ppm": "ppm trend (example)", "c1": "Root cause found", "c2": "Actions implemented", "c3": "Effectiveness verified"}
+FR["hero_g"] = {"de": "Allemagne", "de_s": "Votre siège", "tn": "Tunisie", "tn_s": "Votre fournisseur", "mid": "Nous sur site",
+                "card": "Audit fournisseur", "ppm": "Évolution ppm (exemple)", "c1": "Cause racine identifiée", "c2": "Actions mises en place", "c3": "Efficacité vérifiée"}
+
+
+# ---------- IMS-Projekt (aktive Mitwirkung bei LEONI) ----------
+DE["projects"].append(("Abgeschlossen · Mitwirkung", "Integriertes Managementsystem (IMS) bei LEONI",
+    "Aktive Mitarbeit an der Einführung des IMS auf Werksebene: Qualität (IATF 16949 / ISO 9001), Umwelt (ISO 14001) und Arbeitsschutz (ISO 45001) in einem gemeinsamen Prozessmodell. Mitwirkung an Prozessbeschreibungen, lokalen Standards, Schulungen und der Vorbereitung auf Zertifizierungsaudits."))
+EN["projects"].append(("Completed · contributor", "Integrated management system (IMS) at LEONI",
+    "Active contribution to rolling out the IMS at plant level: quality (IATF 16949 / ISO 9001), environment (ISO 14001) and occupational health and safety (ISO 45001) in one shared process model. Contributed to process descriptions, local standards, training and certification audit preparation."))
+FR["projects"].append(("Terminé · contributeur", "Système de management intégré (SMI) chez LEONI",
+    "Participation active au déploiement du SMI au niveau usine : qualité (IATF 16949 / ISO 9001), environnement (ISO 14001) et santé-sécurité (ISO 45001) dans un modèle de processus commun. Contribution aux descriptions de processus, standards locaux, formations et à la préparation des audits de certification."))
+for L, txt in [(DE, "Mitwirkung am Integrierten Managementsystem: Qualität, Umwelt und Arbeitsschutz nach IATF 16949, ISO 14001 und ISO 45001."),
+               (EN, "Contribution to the integrated management system: quality, environment and safety to IATF 16949, ISO 14001 and ISO 45001."),
+               (FR, "Contribution au système de management intégré : qualité, environnement et sécurité selon IATF 16949, ISO 14001 et ISO 45001.")]:
+    L["gallery"][7] = (L["gallery"][7][0], txt)
+    L["timeline"][1][3].insert(1, {"de": "Aktive Mitwirkung an der Einführung des Integrierten Managementsystems (IMS) auf Werksebene",
+                                   "en": "Active contribution to the plant-level rollout of the integrated management system (IMS)",
+                                   "fr": "Participation active au déploiement du système de management intégré (SMI) au niveau usine"}[L["lang"]])

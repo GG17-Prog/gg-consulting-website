@@ -100,12 +100,14 @@ dl.side dt{font-size:13px;text-transform:uppercase;letter-spacing:1px;color:var(
 footer{background:var(--navy);color:#C9D3E2;padding:28px 0;font-size:14px}
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
 footer a{color:#fff;margin-left:12px}
-.hero{display:grid;grid-template-columns:1.25fr 1fr;gap:40px;align-items:center}
+.hero{display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:center}
+.hbg{position:absolute;z-index:-1;inset:-20px -40px -20px -40px;width:calc(100% + 80px);height:calc(100% + 40px);opacity:.8;filter:blur(1px)}
+.hcol{position:relative;isolation:isolate;display:flex;align-items:center;justify-content:center;min-height:440px}
 .hero figure{border-radius:var(--r);overflow:hidden;aspect-ratio:4/3;background:var(--soft)}
 .hero img,.fig img{width:100%;height:100%;object-fit:cover}
 .fig{border-radius:var(--r);overflow:hidden;border:1px solid var(--line);background:#fff}
 .fig div{aspect-ratio:16/10;background:var(--soft)}.fig figcaption{padding:12px 16px;font-weight:600;color:var(--navy);font-size:15px}
-@media(max-width:900px){.hero{grid-template-columns:1fr}.hero figure{aspect-ratio:16/9}}
+@media(max-width:900px){.hero{grid-template-columns:1fr}.hbg{opacity:.45}.hcol{min-height:380px}}
 .headline{font-weight:600;color:var(--navy-2);margin:-4px 0 18px;max-width:820px}
 .bgintro{display:grid;grid-template-columns:1fr 1fr;gap:24px;max-width:980px;color:var(--ink)}
 .bgintro p:first-child{font-size:19px;line-height:1.55}
@@ -115,6 +117,13 @@ footer a{color:#fff;margin-left:12px}
 ul.pts{list-style:none}ul.pts li{position:relative;padding:3px 0 3px 18px;color:var(--ink);font-size:16px}
 ul.pts li:before{content:"";position:absolute;left:2px;top:13px;width:6px;height:6px;border-radius:50%;background:var(--accent)}
 .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}.tags span{font-size:12px;font-weight:700;color:var(--navy);background:var(--soft);border:1px solid var(--line);border-radius:4px;padding:3px 8px}
+.hgcard{background:rgba(255,255,255,.92);backdrop-filter:blur(4px);border:1px solid var(--line);border-radius:10px;padding:14px 16px;box-shadow:0 8px 24px rgba(11,37,69,.12);max-width:330px}
+.hgcard b{color:var(--navy);font-size:15px}.hgcard small{color:var(--muted);font-size:12px}
+.hgrow{display:flex;gap:14px;align-items:flex-end;margin:8px 0 4px}
+.hgcard ul{list-style:none;font-size:13px;color:var(--ink)}.hgcard li{padding:2px 0 2px 20px;position:relative}
+.hgcard li:before{content:"";position:absolute;left:3px;top:7px;width:9px;height:5px;border-left:2px solid #1E7B4F;border-bottom:2px solid #1E7B4F;transform:rotate(-45deg)}
+.wf h3{display:flex;gap:10px;align-items:center;font-size:17px}.wf h3 i{width:10px;height:10px;border-radius:2px;background:var(--accent);flex:none}
+@media(max-width:600px){.hgcard{max-width:none}}
 @media(max-width:900px){.bgintro{grid-template-columns:1fr}.g4f{grid-template-columns:1fr 1fr}.g3,.g4{grid-template-columns:1fr 1fr}ol.steps{grid-template-columns:1fr 1fr}.ct{grid-template-columns:1fr}}
 @media(max-width:600px){body{font-size:16px}.top{height:60px}.brand small{display:none}.top .btn{display:none}
 .g3,.g2,.g4,ol.steps,.row2{grid-template-columns:1fr}.facts{gap:8px}.facts span{font-size:13px;line-height:1.3;display:block}section.panel{padding:36px 0}nav.tabs a{padding:12px 14px}.facts b{font-size:26px}}
@@ -134,6 +143,28 @@ document.querySelectorAll('.langs a').forEach(function(a){a.addEventListener('cl
 LOGO = ('<svg width="38" height="38" viewBox="0 0 38 38" aria-hidden="true"><rect width="38" height="38" rx="8" fill="#0B2545"/>'
         '<text x="19" y="25" text-anchor="middle" font-family="system-ui,Arial" font-size="15" font-weight="700" fill="#fff">GG</text>'
         '<rect x="9" y="29" width="20" height="2" fill="#B08D3C"/></svg>')
+
+
+def hero_graphic(t):
+    g = t["hero_g"]
+    dots = "".join(f'<circle cx="{x}" cy="{y}" r="1.4"/>' for x in range(10, 1120, 24) for y in range(10, 520, 24))
+    bars = "".join(f'<rect x="{6 + i * 22}" y="{58 - h}" width="14" height="{h}" rx="2" fill="{"#B08D3C" if i == 5 else "#0B2545"}" opacity="{1 if i == 5 else 0.9 - i * 0.12:.2f}"/>'
+                   for i, h in enumerate([46, 40, 31, 22, 15, 9]))
+    checks = "".join(f'<li>{e(g[k])}</li>' for k in ("c1", "c2", "c3"))
+    dots = "".join(f'<circle cx="{x}" cy="{y}" r="1.4"/>' for x in range(8, 640, 22) for y in range(8, 540, 22))
+    bg = f'''<svg class="hbg" viewBox="0 0 640 540" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+<defs><radialGradient id="glow" cx="50%" cy="50%" r="60%"><stop offset="0" stop-color="#DCE4EF"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient></defs>
+<rect width="640" height="540" fill="url(#glow)"/><g fill="#C9D3E2">{dots}</g>
+<path d="M560 62 C 660 200, 640 470, 330 505 S 90 490, 70 478" fill="none" stroke="#B08D3C" stroke-width="3" stroke-dasharray="9 9"/>
+<circle cx="560" cy="62" r="28" fill="#0B2545" opacity=".12"/><circle cx="560" cy="62" r="9" fill="#0B2545"/>
+<circle cx="70" cy="478" r="28" fill="#0B2545" opacity=".12"/><circle cx="70" cy="478" r="9" fill="#0B2545"/>
+<text x="526" y="58" text-anchor="end" font-size="21" font-weight="700" fill="#0B2545">{e(g["de"])}</text>
+<text x="526" y="80" text-anchor="end" font-size="15" fill="#5B6677">{e(g["de_s"])}</text>
+<text x="108" y="474" font-size="21" font-weight="700" fill="#0B2545">{e(g["tn"])}</text>
+<text x="108" y="496" font-size="15" fill="#5B6677">{e(g["tn_s"])}</text>
+<circle cx="618" cy="330" r="6" fill="#B08D3C"/></svg>'''
+    card = f'''<div class="hgcard" aria-hidden="true"><b>{e(g["card"])}</b><div class="hgrow"><svg viewBox="0 0 140 60" width="140" height="60">{bars}</svg><ul>{checks}</ul></div><small>{e(g["ppm"])}</small></div>'''
+    return bg, card
 
 
 def li_check(items):
@@ -169,8 +200,9 @@ def page(t):
     projects = "".join(
         f'<article class="card{" main" if n == 0 else ""}"><span class="badge">{e(b)}</span><h3>{e(h)}</h3><p>{e(p)}</p></article>'
         for n, (b, h, p) in enumerate(t["projects"]))
-    gallery = "".join(f'<div class="tile"><i></i>{e(g)}</div>' for g in t["gallery"])
+    gallery = "".join(f'<div class="card wf"><h3><i></i>{e(a)}</h3><p>{e(d)}</p></div>' for a, d in t["gallery"])
     figs = "".join(f'<figure class="fig"><div><img src="{IMG(p, 800)}" loading="lazy" decoding="async" width="800" height="500" alt="{e(c)}"></div><figcaption>{e(c)}</figcaption></figure>' for p, c in zip(IMG_PROJ, t["img_caps"]))
+    hg_bg, hg_card = hero_graphic(t)
     va = "".join(f'<div class="card"><span class="badge">{n+1:02d}</span><h3>{e(a)}</h3><p>{e(b)}</p></div>' for n, (a, b) in enumerate(t["va"]))
     evcols = "".join(f'<div class="card"><h3>{e(a)}</h3><p>{e(b)}</p></div>' for a, b in t["ev_cols"])
     topics = "".join(f"<option>{e(o)}</option>" for o in t["topics"])
@@ -226,7 +258,7 @@ def page(t):
  <h1>{e(t["hero_h1"])}</h1>
  <p class="lead">{e(t["hero_sub"])}</p>
  <div class="actions"><a class="btn btn-p" href="#kontakt">{e(t["btn_primary"])}</a><a class="btn btn-s" href="#leistungen">{e(t["btn_secondary"])}</a></div>
- </div><figure><img src="{IMG(IMG_HERO, 900)}" srcset="{IMG(IMG_HERO, 600)} 600w, {IMG(IMG_HERO, 900)} 900w" sizes="(max-width:900px) 100vw, 480px" width="900" height="675" alt="" fetchpriority="high"></figure></div>
+ </div><div class="hcol">{hg_bg}{hg_card}</div></div>
  <div class="facts">{facts}</div>
  <div class="band"><h2>{e(t["problem_h"])}</h2><p>{e(t["problem_p"])}</p></div>
  <h2>{e(t["va_h"])}</h2>
