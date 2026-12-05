@@ -79,9 +79,9 @@ ol.steps li{counter-increment:s;border-top:3px solid var(--navy);padding-top:12p
 ol.steps li:before{content:counter(s);font-weight:700;color:var(--accent);font-size:14px}
 ol.steps b{display:block;color:var(--navy)}ol.steps span{color:var(--muted);font-size:15px}
 .tl{list-style:none;border-left:2px solid var(--line);margin-left:8px}
-.tl li{position:relative;padding:0 0 26px 26px}
-.tl li:before{content:"";position:absolute;left:-7px;top:6px;width:12px;height:12px;border-radius:50%;background:#fff;border:3px solid var(--navy)}
-.tl li:last-child:before{background:var(--accent);border-color:var(--accent)}
+.tl>li{position:relative;padding:0 0 26px 26px}
+.tl>li:before{content:"";position:absolute;left:-7px;top:6px;width:12px;height:12px;border-radius:50%;background:#fff;border:3px solid var(--navy)}
+.tl>li:last-child:before{background:var(--accent);border-color:var(--accent)}
 .tl .when{font-size:13px;font-weight:700;color:var(--accent);text-transform:uppercase;letter-spacing:1px}
 .tl p{color:var(--muted);font-size:16px}
 .tile{border:1px solid var(--line);border-radius:var(--r);padding:18px;display:flex;align-items:center;gap:12px;font-weight:600;color:var(--navy);background:var(--soft)}
@@ -105,7 +105,16 @@ footer a{color:#fff;margin-left:12px}
 .fig{border-radius:var(--r);overflow:hidden;border:1px solid var(--line);background:#fff}
 .fig div{aspect-ratio:16/10;background:var(--soft)}.fig figcaption{padding:12px 16px;font-weight:600;color:var(--navy);font-size:15px}
 @media(max-width:900px){.hero{grid-template-columns:1fr}.hero figure{aspect-ratio:16/9}}
-@media(max-width:900px){.g3,.g4{grid-template-columns:1fr 1fr}ol.steps{grid-template-columns:1fr 1fr}.ct{grid-template-columns:1fr}}
+.headline{font-weight:600;color:var(--navy-2);margin:-4px 0 18px;max-width:820px}
+.bgintro{display:grid;grid-template-columns:1fr 1fr;gap:24px;max-width:980px;color:var(--ink)}
+.bgintro p:first-child{font-size:19px;line-height:1.55}
+.g4f{grid-template-columns:repeat(4,1fr);margin-top:28px}
+.tl>li{padding-bottom:32px}
+.tl .org{font-weight:600;color:var(--muted);margin:-2px 0 8px}
+ul.pts{list-style:none}ul.pts li{position:relative;padding:3px 0 3px 18px;color:var(--ink);font-size:16px}
+ul.pts li:before{content:"";position:absolute;left:2px;top:13px;width:6px;height:6px;border-radius:50%;background:var(--accent)}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}.tags span{font-size:12px;font-weight:700;color:var(--navy);background:var(--soft);border:1px solid var(--line);border-radius:4px;padding:3px 8px}
+@media(max-width:900px){.bgintro{grid-template-columns:1fr}.g4f{grid-template-columns:1fr 1fr}.g3,.g4{grid-template-columns:1fr 1fr}ol.steps{grid-template-columns:1fr 1fr}.ct{grid-template-columns:1fr}}
 @media(max-width:600px){body{font-size:16px}.top{height:60px}.brand small{display:none}.top .btn{display:none}
 .g3,.g2,.g4,ol.steps,.row2{grid-template-columns:1fr}.facts{gap:8px}.facts span{font-size:13px;line-height:1.3;display:block}section.panel{padding:36px 0}nav.tabs a{padding:12px 14px}.facts b{font-size:26px}}
 @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
@@ -147,7 +156,13 @@ def page(t):
         for n, (b, h, p, items) in enumerate(t["services"]))
     steps = "".join(f"<li><b>{e(a)}</b><span>{e(b)}</span></li>" for a, b in t["process"])
     timeline = "".join(
-        f'<li><div class="when">{e(w)}</div><h3>{e(h)}</h3><p>{e(p)}</p></li>' for w, h, p in t["timeline"])
+        f'<li><div class="when">{e(w)}</div><h3>{e(h)}</h3>'
+        + (f'<p class="org">{e(o)}</p>' if o else '')
+        + '<ul class="pts">' + "".join(f"<li>{e(x)}</li>" for x in pts) + '</ul>'
+        + ('<div class="tags">' + "".join(f"<span>{e(g)}</span>" for g in tags) + '</div>' if tags else '')
+        + '</li>' for w, h, o, pts, tags in t["timeline"])
+    bgstats = "".join(f"<div><b>{e(a)}</b><span>{e(b)}</span></div>" for a, b in t["bg_stats"])
+    methods = "".join(f"<span>{e(m)}</span>" for m in t["methods"])
     audits = "".join(f'<div class="card"><h3>{e(a)}</h3><p>{e(b)}</p></div>' for a, b in t["audits"])
     strengths = "".join(f'<div class="card"><h3>{e(a)}</h3><p>{e(b)}</p></div>' for a, b in t["strengths"])
     projects = "".join(
@@ -232,13 +247,20 @@ def page(t):
 </div></section>
 
 <section class="panel" id="werdegang"><div class="wrap">
- <h2>{e(t["bg_h"])}</h2>
- <p class="intro">{e(t["bg_intro"])}</p>
+ <p class="kicker">{e(t["bg_h"])}</p>
+ <h2>{e(t["bg_name"])}</h2>
+ <p class="headline">{e(t["bg_headline"])}</p>
+ <div class="bgintro"><p>{e(t["bg_intro"])}</p><p>{e(t["bg_intro2"])}</p></div>
+ <div class="facts g4f">{bgstats}</div>
+ <h2 class="sub">{e(t["tl_h"])}</h2>
  <ol class="tl">{timeline}</ol>
+ <h2 class="sub">{e(t["meth_h"])}</h2>
+ <div class="chips">{methods}</div>
  <h2 class="sub">{e(t["audit_h"])}</h2>
  <div class="grid g2">{audits}</div>
  <h2 class="sub">{e(t["str_h"])}</h2>
  <div class="grid g4">{strengths}</div>
+ <div class="band" style="margin-bottom:0"><p>{e(t["bg_cta"])}</p><p style="margin-top:14px"><a class="btn btn-p" href="#kontakt">{e(t["cta"])}</a></p></div>
 </div></section>
 
 <section class="panel" id="projekte"><div class="wrap">
