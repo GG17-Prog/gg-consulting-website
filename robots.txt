@@ -1,4 +1,4 @@
-# robots.txt – GG Consulting
+# robots.txt – GG Strategic Partners
 # Erlaubt allen Suchmaschinen-Crawlern den Zugriff auf die gesamte Seite
 # und zeigt ihnen, wo die Sitemap liegt.
 
