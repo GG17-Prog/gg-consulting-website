@@ -593,3 +593,16 @@ EN["projects"] = [EN["projects"][0], ("Completed", "Systematic repeatability mea
     "Project from my thesis and my time at Preccon Robotics: systematic analysis of repeatability with dedicated measurement methods and charts.")]
 FR["projects"] = [FR["projects"][0], ("Terminé", "Analyse systématique de la répétabilité",
     "Projet issu de mon mémoire et de mon passage chez Preccon Robotics : analyse systématique de la répétabilité avec des méthodes de mesure et des diagrammes dédiés.")]
+
+
+# ---------- ML-Projekt genauer, Arbeitsfeld Fehleranalyse ----------
+DE["projects"][0] = ("Aktiv", "Kabelbaum-QA: ML-basierte Fehlererkennung",
+    "Software, die Prüfprotokolle elektrischer Kabelbaum-Prüftische auswertet. Ein Machine-Learning-Modell stuft jeden Prüfling als OK, Risiko oder NOK ein, erkennt wiederkehrende Fehlerbilder wie Unterbrechung, Kurzschluss oder fehlende Komponenten und unterscheidet echte Produktfehler von Prüftisch-Problemen wie verschlissenen Prüfnadeln. Die Software läuft lokal im Werk, ohne Cloud: Ihre Produktionsdaten bleiben im Haus.")
+EN["projects"][0] = ("Active", "Wire harness QA: ML-based defect detection",
+    "Software that analyses test reports from electrical wire harness test benches. A machine learning model classifies every unit as OK, risk or NOK, detects recurring fault patterns such as opens, shorts or missing components, and separates genuine product defects from test bench issues such as worn test pins. It runs locally in the plant, without the cloud: your production data stays in-house.")
+FR["projects"][0] = ("Actif", "QA faisceaux : détection de défauts par ML",
+    "Logiciel qui analyse les rapports des bancs de test électrique de faisceaux. Un modèle d'apprentissage automatique classe chaque pièce en OK, risque ou NOK, détecte les défauts récurrents comme les circuits ouverts, courts-circuits ou composants absents, et distingue les vrais défauts produit des problèmes de banc comme des pointes de test usées. Il fonctionne en local dans l'usine, sans cloud : vos données de production restent chez vous.")
+for L, old, new in [(DE, "Fehlervermeidung", "Fehleranalyse und Ursachenabstellung"),
+                    (EN, "Defect prevention", "Failure analysis and root cause elimination"),
+                    (FR, "Prévention des défauts", "Analyse de défaillance et élimination des causes")]:
+    L["gallery"] = [new if g == old else g for g in L["gallery"]]
