@@ -74,6 +74,7 @@ ul.check li:before{content:"";position:absolute;left:4px;top:13px;width:12px;hei
 blockquote{margin-top:48px;padding:28px;border-radius:var(--r);background:var(--navy);color:#fff;font-size:20px;line-height:1.5}
 blockquote cite{display:block;margin-top:12px;font-size:14px;font-style:normal;color:#C9D3E2}
 h2.sub{font-size:24px;margin:52px 0 18px}
+.va .card{border-top:3px solid var(--navy)}
 ol.steps{list-style:none;display:grid;grid-template-columns:repeat(5,1fr);gap:14px;counter-reset:s}
 ol.steps li{counter-increment:s;border-top:3px solid var(--navy);padding-top:12px}
 ol.steps li:before{content:counter(s);font-weight:700;color:var(--accent);font-size:14px}
@@ -170,6 +171,7 @@ def page(t):
         for n, (b, h, p) in enumerate(t["projects"]))
     gallery = "".join(f'<div class="tile"><i></i>{e(g)}</div>' for g in t["gallery"])
     figs = "".join(f'<figure class="fig"><div><img src="{IMG(p, 800)}" loading="lazy" decoding="async" width="800" height="500" alt="{e(c)}"></div><figcaption>{e(c)}</figcaption></figure>' for p, c in zip(IMG_PROJ, t["img_caps"]))
+    va = "".join(f'<div class="card"><span class="badge">{n+1:02d}</span><h3>{e(a)}</h3><p>{e(b)}</p></div>' for n, (a, b) in enumerate(t["va"]))
     evcols = "".join(f'<div class="card"><h3>{e(a)}</h3><p>{e(b)}</p></div>' for a, b in t["ev_cols"])
     topics = "".join(f"<option>{e(o)}</option>" for o in t["topics"])
     side = "".join(f"<div><dt>{e(a)}</dt><dd>{e(b)}</dd></div>" for a, b in t["side"])
@@ -227,7 +229,10 @@ def page(t):
  </div><figure><img src="{IMG(IMG_HERO, 900)}" srcset="{IMG(IMG_HERO, 600)} 600w, {IMG(IMG_HERO, 900)} 900w" sizes="(max-width:900px) 100vw, 480px" width="900" height="675" alt="" fetchpriority="high"></figure></div>
  <div class="facts">{facts}</div>
  <div class="band"><h2>{e(t["problem_h"])}</h2><p>{e(t["problem_p"])}</p></div>
- <h2>{e(t["benefits_h"])}</h2>
+ <h2>{e(t["va_h"])}</h2>
+ <p class="intro">{e(t["va_lead"])}</p>
+ <div class="grid g3 va">{va}</div>
+ <h2 class="sub">{e(t["benefits_h"])}</h2>
  <div class="grid g3">{benefits}</div>
  <h2 class="sub">{e(t["expertise_h"])}</h2>
  <div class="chips">{chips}</div>
@@ -241,7 +246,7 @@ def page(t):
  <div class="grid g3">{services}</div>
  <h2 class="sub">{e(t["process_h"])}</h2>
  <ol class="steps">{steps}</ol>
- <div class="band"><h2>{e(t["conf_h"])}</h2><p>{e(t["conf_p"])}</p></div>
+ <div class="band"><h2>{e(t["conf_h"])}</h2><p>{e(t["conf_p"])}</p><p style="margin-top:10px">{e(t["conf_p2"])}</p></div>
  <p class="note">{e(t["price_note"])}</p>
  <p style="margin-top:18px"><a class="btn btn-p" href="#kontakt">{e(t["cta"])}</a></p>
 </div></section>
@@ -302,7 +307,7 @@ def page(t):
 </div></section>
 
 </main>
-<footer><div class="wrap"><span>&copy; 2026 GG Strategic Partners · {e(t["footer"])}</span><span>{langs.replace(' aria-current="true"', '')}</span></div></footer>
+<footer><div class="wrap"><span>&copy; 2026 GG Strategic Partners · {e(t["footer"])} · <a href="{t["legal_path"]}#impressum" style="margin:0">{e(t["legal_link"])}</a> · <a href="{t["legal_path"]}#datenschutz" style="margin:0">{e(t["privacy_link"])}</a></span><span>{langs.replace(' aria-current="true"', '')}</span></div></footer>
 <script>{JS}</script>
 </body>
 </html>
@@ -320,6 +325,20 @@ h1{{color:#0B2545;font-size:26px;margin:0 0 10px}}p{{color:#5B6677}}a{{display:i
 """
 
 
+def legal(t):
+    rows = lambda items: "".join(f"<div><dt>{e(a)}</dt><dd>{e(b)}</dd></div>" for a, b in items)
+    return f"""<!DOCTYPE html><html lang="{t["lang"]}"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{e(t["legal_title"])} | GG Strategic Partners</title><meta name="robots" content="noindex,follow"><style>{CSS}
+.legal dl{{border:1px solid var(--line);border-radius:var(--r);padding:6px 22px;margin:14px 0 18px}}.legal dl div{{padding:12px 0;border-bottom:1px solid var(--line)}}.legal dl div:last-child{{border:0}}
+.legal dt{{font-weight:700;color:var(--navy)}}.legal dd{{color:var(--ink)}}.legal h2{{margin-top:36px}}</style></head>
+<body><header><div class="wrap top"><a class="brand" href="{t["path"]}">{LOGO}<span>GG Strategic Partners</span></a><a class="btn btn-s" href="{t["path"]}">{e(t["back"])}</a></div></header>
+<main class="wrap legal" style="padding:40px 20px 60px"><h1 style="font-size:32px">{e(t["legal_title"])}</h1>
+<h2 id="impressum">{e(t["imp_h"])}</h2><dl>{rows(t["imp"])}</dl><p class="note">{e(t["imp_note"])}</p>
+<h2 id="datenschutz">{e(t["dp_h"])}</h2><dl>{rows(t["dp"])}</dl><p class="note">{e(t["dp_date"])}</p></main>
+<footer><div class="wrap"><span>&copy; 2026 GG Strategic Partners</span></div></footer></body></html>
+"""
+
+
 def main():
     for t in LANGS:
         out = ROOT / t["path"].strip("/") / "index.html" if t["path"] != "/" else ROOT / "index.html"
@@ -327,7 +346,9 @@ def main():
         out.write_text(page(t), encoding="utf-8")
         name = "success.html" if t["lang"] == "de" else f"success-{t['lang']}.html"
         (ROOT / name).write_text(success(t), encoding="utf-8")
-        print("written", out.relative_to(ROOT), name)
+        lp = ROOT / t["legal_path"].lstrip("/")
+        lp.write_text(legal(t), encoding="utf-8")
+        print("written", out.relative_to(ROOT), name, lp.relative_to(ROOT))
 
 
 if __name__ == "__main__":
