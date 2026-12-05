@@ -248,7 +248,7 @@ def page(t):
 <a class="skip" href="#main">{e(t["skip"])}</a>
 <header>
  <div class="wrap top">
-  <a class="brand" href="#start">{LOGO}<span>GG Strategic Partners<small>{e(t["hero_kicker"])}</small></span></a>
+  <a class="brand" href="#start">{LOGO}<span>GG Strategic Partners<small>{e(t["brand_sub"])}</small></span></a>
   <div class="right"><nav class="langs" aria-label="Language">{langs}</nav><a class="btn btn-p" href="#kontakt">{e(t["cta"])}</a></div>
  </div>
  <nav class="tabs" aria-label="Menu"><div class="wrap"><ul>{tabs}</ul></div></nav>

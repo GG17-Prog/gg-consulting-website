@@ -704,3 +704,9 @@ for L, txt in [(DE, "Lieferanten- und Prozessaudits im In- und Ausland, mit bele
                (EN, "Supplier and process audits at home and abroad, with documented findings followed up until closure."),
                (FR, "Audits fournisseurs et process en Tunisie et à l'étranger, constats documentés et suivis jusqu'à clôture.")]:
     L["gallery"][6] = (L["gallery"][6][0], txt)
+
+
+# ---------- Unterzeile neben dem Logo ----------
+DE["brand_sub"] = "Qualitätspartner deutscher Unternehmen in Tunesien"
+EN["brand_sub"] = "Quality partner for German companies in Tunisia"
+FR["brand_sub"] = "Partenaire qualité des entreprises allemandes en Tunisie"
