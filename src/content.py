@@ -927,3 +927,9 @@ EN["projects"][0] = ("Further development", "Wire harness QA: ML-based defect de
     "In-house development, already tested in a plant and currently being further developed. Goal: analyse test reports from electrical wire harness test benches. A machine learning model is designed to classify every unit as OK, risk or NOK, detect recurring fault patterns such as opens, shorts or missing components, and separate genuine product defects from test bench issues such as worn test pins. The software is designed to run locally in the plant, without the cloud: production data stays in-house.")
 FR["projects"][0] = ("En amélioration", "QA faisceaux : détection de défauts par ML",
     "Développement interne, déjà testé en usine et actuellement en phase d'amélioration. Objectif : analyser les rapports des bancs de test électrique de faisceaux. Un modèle d'apprentissage automatique doit classer chaque pièce en OK, risque ou NOK, détecter les défauts récurrents comme les circuits ouverts, courts-circuits ou composants absents, et distinguer les vrais défauts produit des problèmes de banc comme des pointes de test usées. Le logiciel est conçu pour fonctionner en local dans l'usine, sans cloud : les données de production restent chez vous.")
+
+
+# ---------- Kennzahlen Startseite: deutsche Industrie + Qualitätsmanagement ----------
+DE["facts"] = [("10+", "Jahre deutsche Industrie"), ("5+", "Jahre Qualitätsmanagement Automotive"), ("4", "Sprachen: DE, FR, AR, EN"), ("100 %", "Einsatz in ganz Tunesien")]
+EN["facts"] = [("10+", "years in German industry"), ("5+", "years of automotive quality management"), ("4", "languages: DE, FR, AR, EN"), ("100 %", "coverage across Tunisia")]
+FR["facts"] = [("10+", "ans dans l'industrie allemande"), ("5+", "ans en management de la qualité automobile"), ("4", "langues : DE, FR, AR, EN"), ("100 %", "couverture de la Tunisie")]
