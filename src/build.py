@@ -74,14 +74,17 @@ ul.check li:before{content:"";position:absolute;left:4px;top:13px;width:12px;hei
 blockquote{margin-top:48px;padding:28px;border-radius:var(--r);background:var(--navy);color:#fff;font-size:20px;line-height:1.5}
 blockquote cite{display:block;margin-top:12px;font-size:14px;font-style:normal;color:#C9D3E2}
 h2.sub{font-size:24px;margin:52px 0 18px}
+.va .card{border-top:3px solid var(--navy)}
+.band.rep{background:var(--navy);color:#fff;border-left-color:var(--accent)}.band.rep h2{color:#fff}.band.rep .note{color:#C9D3E2}
+.acc .no ul{list-style:none;margin-top:14px}.acc .no li{padding:6px 0 6px 28px;position:relative;font-size:16px;border-top:1px solid var(--line);color:var(--muted)}.acc .no li:before,.acc .no li:after{content:"";position:absolute;left:6px;top:17px;width:12px;height:2px;background:#B3261E;transform:rotate(45deg)}.acc .no li:after{transform:rotate(-45deg)}
 ol.steps{list-style:none;display:grid;grid-template-columns:repeat(5,1fr);gap:14px;counter-reset:s}
 ol.steps li{counter-increment:s;border-top:3px solid var(--navy);padding-top:12px}
 ol.steps li:before{content:counter(s);font-weight:700;color:var(--accent);font-size:14px}
 ol.steps b{display:block;color:var(--navy)}ol.steps span{color:var(--muted);font-size:15px}
 .tl{list-style:none;border-left:2px solid var(--line);margin-left:8px}
-.tl li{position:relative;padding:0 0 26px 26px}
-.tl li:before{content:"";position:absolute;left:-7px;top:6px;width:12px;height:12px;border-radius:50%;background:#fff;border:3px solid var(--navy)}
-.tl li:last-child:before{background:var(--accent);border-color:var(--accent)}
+.tl>li{position:relative;padding:0 0 26px 26px}
+.tl>li:before{content:"";position:absolute;left:-7px;top:6px;width:12px;height:12px;border-radius:50%;background:#fff;border:3px solid var(--navy)}
+.tl>li:last-child:before{background:var(--accent);border-color:var(--accent)}
 .tl .when{font-size:13px;font-weight:700;color:var(--accent);text-transform:uppercase;letter-spacing:1px}
 .tl p{color:var(--muted);font-size:16px}
 .tile{border:1px solid var(--line);border-radius:var(--r);padding:18px;display:flex;align-items:center;gap:12px;font-weight:600;color:var(--navy);background:var(--soft)}
@@ -99,16 +102,34 @@ dl.side dt{font-size:13px;text-transform:uppercase;letter-spacing:1px;color:var(
 footer{background:var(--navy);color:#C9D3E2;padding:28px 0;font-size:14px}
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
 footer a{color:#fff;margin-left:12px}
-.hero{display:grid;grid-template-columns:1.25fr 1fr;gap:40px;align-items:center}
+.hero{display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:center}
+.hbg{position:absolute;z-index:-1;inset:-20px -40px -20px -40px;width:calc(100% + 80px);height:calc(100% + 40px);opacity:.8;filter:blur(1px)}
+.hcol{position:relative;isolation:isolate;display:flex;align-items:center;justify-content:center;min-height:440px}
 .hero figure{border-radius:var(--r);overflow:hidden;aspect-ratio:4/3;background:var(--soft)}
 .hero img,.fig img{width:100%;height:100%;object-fit:cover}
 .fig{border-radius:var(--r);overflow:hidden;border:1px solid var(--line);background:#fff}
 .fig div{aspect-ratio:16/10;background:var(--soft)}.fig figcaption{padding:12px 16px;font-weight:600;color:var(--navy);font-size:15px}
-@media(max-width:900px){.hero{grid-template-columns:1fr}.hero figure{aspect-ratio:16/9}}
-@media(max-width:900px){.g3,.g4{grid-template-columns:1fr 1fr}ol.steps{grid-template-columns:1fr 1fr}.ct{grid-template-columns:1fr}}
+@media(max-width:900px){.hero{grid-template-columns:1fr}.hbg{opacity:.45}.hcol{min-height:380px}}
+.headline{font-weight:600;color:var(--navy-2);margin:-4px 0 18px;max-width:820px}
+.bgintro{display:grid;grid-template-columns:1fr 1fr;gap:24px;max-width:980px;color:var(--ink)}
+.bgintro p:first-child{font-size:19px;line-height:1.55}
+.g4f{grid-template-columns:repeat(4,1fr);margin-top:28px}
+.tl>li{padding-bottom:32px}
+.tl .org{font-weight:600;color:var(--muted);margin:-2px 0 8px}
+ul.pts{list-style:none}ul.pts li{position:relative;padding:3px 0 3px 18px;color:var(--ink);font-size:16px}
+ul.pts li:before{content:"";position:absolute;left:2px;top:13px;width:6px;height:6px;border-radius:50%;background:var(--accent)}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}.tags span{font-size:12px;font-weight:700;color:var(--navy);background:var(--soft);border:1px solid var(--line);border-radius:4px;padding:3px 8px}
+.hgcard{background:rgba(255,255,255,.92);backdrop-filter:blur(4px);border:1px solid var(--line);border-radius:10px;padding:14px 16px;box-shadow:0 8px 24px rgba(11,37,69,.12);min-width:300px;max-width:340px}
+.hgcard b{color:var(--navy);font-size:15px}.hgcard small{color:var(--muted);font-size:12px}
+.hgcard .sub{display:block;margin:2px 0 12px}.lv{list-style:none;display:grid;gap:6px;margin:2px 0 4px}.lv li{display:flex;gap:10px;align-items:center;font-size:13.5px;color:var(--ink);padding:7px 10px;border:1px solid var(--line);border-radius:7px;background:#fff}.lv li span{flex:none;font-size:11px;font-weight:700;color:#fff;background:var(--navy);border-radius:4px;padding:3px 7px}.lv li:last-child span{background:var(--accent)}.d8{display:grid;grid-template-columns:repeat(8,1fr);gap:4px;margin-bottom:12px}.d8 .d{font-size:11px;font-weight:700;text-align:center;padding:5px 0;border-radius:4px;background:var(--navy);color:#fff}.d8 .last{background:var(--accent)}.hgcard .st{display:inline-flex;align-items:center;gap:7px;margin-top:10px;font-size:13px;font-weight:700;color:#1E7B4F;background:#EAF5EF;border-radius:999px;padding:5px 11px}.hgcard .st i{width:8px;height:8px;border-radius:50%;background:#1E7B4F}
+.hgcard ul{list-style:none;font-size:13px;color:var(--ink)}.hgcard li{padding:2px 0 2px 20px;position:relative}
+.hgcard li:before{content:"";position:absolute;left:3px;top:7px;width:9px;height:5px;border-left:2px solid #1E7B4F;border-bottom:2px solid #1E7B4F;transform:rotate(-45deg)}
+.wf h3{display:flex;gap:10px;align-items:center;font-size:17px}.wf h3 i{width:10px;height:10px;border-radius:2px;background:var(--accent);flex:none}
+@media(max-width:600px){.hgcard{max-width:none}}
+@media(max-width:900px){.bgintro{grid-template-columns:1fr}.g4f{grid-template-columns:1fr 1fr}.g3,.g4{grid-template-columns:1fr 1fr}ol.steps{grid-template-columns:1fr 1fr}.ct{grid-template-columns:1fr}}
 @media(max-width:600px){body{font-size:16px}.top{height:60px}.brand small{display:none}.top .btn{display:none}
 .g3,.g2,.g4,ol.steps,.row2{grid-template-columns:1fr}.facts{gap:8px}.facts span{font-size:13px;line-height:1.3;display:block}section.panel{padding:36px 0}nav.tabs a{padding:12px 14px}.facts b{font-size:26px}}
-@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}.js .rv{opacity:0;transform:translateY(16px);transition:opacity .55s ease,transform .55s ease}.js .rv.in{opacity:1;transform:none}.js section.panel.on{animation:pf .35s ease}@keyframes pf{from{opacity:0}to{opacity:1}}}
 """
 
 JS = """
@@ -116,7 +137,7 @@ JS = """
 for(var i=0;i<ids.length;i++){var p=document.getElementById(ids[i]),t=document.querySelector('nav.tabs a[href="#'+ids[i]+'"]');
 var on=ids[i]===h;p.classList.toggle('on',on);if(on){t.setAttribute('aria-current','page');try{t.scrollIntoView({inline:'center',block:'nearest'})}catch(x){}}else t.removeAttribute('aria-current');}
 setTimeout(function(){window.scrollTo(0,0)},0);}
-document.addEventListener('click',function(ev){var a=ev.target.closest('a[href^="#"]');if(!a)return;var h=a.getAttribute('href').slice(1);if(ids.indexOf(h)<0)return;ev.preventDefault();history.pushState(null,'','#'+h);show();});window.addEventListener('popstate',show);window.addEventListener('hashchange',show);show();
+document.addEventListener('click',function(ev){var a=ev.target.closest('a[href^="#"]');if(!a)return;var h=a.getAttribute('href').slice(1);if(ids.indexOf(h)<0)return;ev.preventDefault();history.pushState(null,'','#'+h);show();});window.addEventListener('popstate',show);window.addEventListener('hashchange',show);show();if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&'IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target);}});},{rootMargin:'0px 0px -8%% 0px'});document.querySelectorAll('.card,.tl>li,.band,.facts>div,.chips,blockquote,ol.steps>li,.hgcard,.fig').forEach(function(el,i){el.classList.add('rv');el.style.transitionDelay=(i%%3)*70+'ms';io.observe(el);});}
 document.querySelectorAll('.langs a').forEach(function(a){a.addEventListener('click',function(){if(location.hash)a.href=a.getAttribute('href')+location.hash;});});
 })();
 """ % str(TABS).replace("'", '"')
@@ -124,6 +145,29 @@ document.querySelectorAll('.langs a').forEach(function(a){a.addEventListener('cl
 LOGO = ('<svg width="38" height="38" viewBox="0 0 38 38" aria-hidden="true"><rect width="38" height="38" rx="8" fill="#0B2545"/>'
         '<text x="19" y="25" text-anchor="middle" font-family="system-ui,Arial" font-size="15" font-weight="700" fill="#fff">GG</text>'
         '<rect x="9" y="29" width="20" height="2" fill="#B08D3C"/></svg>')
+
+
+def hero_graphic(t):
+    g = t["hero_g"]
+    dots = "".join(f'<circle cx="{x}" cy="{y}" r="1.4"/>' for x in range(10, 1120, 24) for y in range(10, 520, 24))
+    dots = "".join(f'<circle cx="{x}" cy="{y}" r="1.4"/>' for x in range(8, 640, 22) for y in range(8, 540, 22))
+    bg = f'''<svg class="hbg" viewBox="0 0 640 540" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+<defs><radialGradient id="glow" cx="50%" cy="50%" r="60%"><stop offset="0" stop-color="#DCE4EF"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient></defs>
+<filter id="fb"><feGaussianBlur stdDeviation="2.2"/></filter>
+<rect width="640" height="540" fill="url(#glow)"/>
+<g filter="url(#fb)" opacity=".5"><g transform="translate(470 108) rotate(-4)"><rect width="96" height="20" fill="#1B1B1B"/><rect y="20" width="96" height="20" fill="#DD0000"/><rect y="40" width="96" height="20" fill="#FFCE00"/></g>
+<g transform="translate(24 380) rotate(3)"><rect width="96" height="62" fill="#E70013"/><circle cx="48" cy="31" r="18" fill="#fff"/><circle cx="50" cy="31" r="13" fill="#E70013"/><circle cx="54" cy="31" r="10.5" fill="#fff"/><path d="M51 31l9.5-3.1-5.9 8.1v-10l5.9 8.1z" fill="#E70013"/></g></g><g fill="#C9D3E2">{dots}</g>
+<path d="M560 62 C 660 200, 640 470, 330 505 S 90 490, 70 478" fill="none" stroke="#B08D3C" stroke-width="3" stroke-dasharray="9 9"/>
+<circle cx="560" cy="62" r="28" fill="#0B2545" opacity=".12"/><circle cx="560" cy="62" r="9" fill="#0B2545"/>
+<circle cx="70" cy="478" r="28" fill="#0B2545" opacity=".12"/><circle cx="70" cy="478" r="9" fill="#0B2545"/>
+<text x="526" y="58" text-anchor="end" font-size="21" font-weight="700" fill="#0B2545">{e(g["de"])}</text>
+<text x="526" y="80" text-anchor="end" font-size="15" fill="#5B6677">{e(g["de_s"])}</text>
+<text x="108" y="474" font-size="21" font-weight="700" fill="#0B2545">{e(g["tn"])}</text>
+<text x="108" y="496" font-size="15" fill="#5B6677">{e(g["tn_s"])}</text>
+<circle cx="618" cy="330" r="6" fill="#B08D3C"/></svg>'''
+    levels = "".join(f'<li><span>{e(a)}</span>{e(q)}</li>' for a, q in g["lv"])
+    card = f'''<div class="hgcard" aria-hidden="true"><b>{e(g["card"])}</b><small class="sub">{e(g["sub"])}</small><ol class="lv">{levels}</ol><span class="st"><i></i>{e(g["foot"])}</span></div>'''
+    return bg, card
 
 
 def li_check(items):
@@ -147,14 +191,23 @@ def page(t):
         for n, (b, h, p, items) in enumerate(t["services"]))
     steps = "".join(f"<li><b>{e(a)}</b><span>{e(b)}</span></li>" for a, b in t["process"])
     timeline = "".join(
-        f'<li><div class="when">{e(w)}</div><h3>{e(h)}</h3><p>{e(p)}</p></li>' for w, h, p in t["timeline"])
+        f'<li><div class="when">{e(w)}</div><h3>{e(h)}</h3>'
+        + (f'<p class="org">{e(o)}</p>' if o else '')
+        + '<ul class="pts">' + "".join(f"<li>{e(x)}</li>" for x in pts) + '</ul>'
+        + ('<div class="tags">' + "".join(f"<span>{e(g)}</span>" for g in tags) + '</div>' if tags else '')
+        + '</li>' for w, h, o, pts, tags in t["timeline"])
+    bgstats = "".join(f"<div><b>{e(a)}</b><span>{e(b)}</span></div>" for a, b in t["bg_stats"])
+    methods = "".join(f"<span>{e(m)}</span>" for m in t["methods"])
     audits = "".join(f'<div class="card"><h3>{e(a)}</h3><p>{e(b)}</p></div>' for a, b in t["audits"])
     strengths = "".join(f'<div class="card"><h3>{e(a)}</h3><p>{e(b)}</p></div>' for a, b in t["strengths"])
     projects = "".join(
         f'<article class="card{" main" if n == 0 else ""}"><span class="badge">{e(b)}</span><h3>{e(h)}</h3><p>{e(p)}</p></article>'
         for n, (b, h, p) in enumerate(t["projects"]))
-    gallery = "".join(f'<div class="tile"><i></i>{e(g)}</div>' for g in t["gallery"])
+    gallery = "".join(f'<div class="card wf"><h3><i></i>{e(a)}</h3><p>{e(d)}</p></div>' for a, d in t["gallery"])
     figs = "".join(f'<figure class="fig"><div><img src="{IMG(p, 800)}" loading="lazy" decoding="async" width="800" height="500" alt="{e(c)}"></div><figcaption>{e(c)}</figcaption></figure>' for p, c in zip(IMG_PROJ, t["img_caps"]))
+    hg_bg, hg_card = hero_graphic(t)
+    acc_no = "".join(f"<li>{e(x)}</li>" for x in t["acc_no"])
+    va = "".join(f'<div class="card"><span class="badge">{n+1:02d}</span><h3>{e(a)}</h3><p>{e(b)}</p></div>' for n, (a, b) in enumerate(t["va"]))
     evcols = "".join(f'<div class="card"><h3>{e(a)}</h3><p>{e(b)}</p></div>' for a, b in t["ev_cols"])
     topics = "".join(f"<option>{e(o)}</option>" for o in t["topics"])
     side = "".join(f"<div><dt>{e(a)}</dt><dd>{e(b)}</dd></div>" for a, b in t["side"])
@@ -196,7 +249,7 @@ def page(t):
 <a class="skip" href="#main">{e(t["skip"])}</a>
 <header>
  <div class="wrap top">
-  <a class="brand" href="#start">{LOGO}<span>GG Strategic Partners<small>{e(t["hero_kicker"])}</small></span></a>
+  <a class="brand" href="#start">{LOGO}<span>GG Strategic Partners<small>{e(t["brand_sub"])}</small></span></a>
   <div class="right"><nav class="langs" aria-label="Language">{langs}</nav><a class="btn btn-p" href="#kontakt">{e(t["cta"])}</a></div>
  </div>
  <nav class="tabs" aria-label="Menu"><div class="wrap"><ul>{tabs}</ul></div></nav>
@@ -209,10 +262,14 @@ def page(t):
  <h1>{e(t["hero_h1"])}</h1>
  <p class="lead">{e(t["hero_sub"])}</p>
  <div class="actions"><a class="btn btn-p" href="#kontakt">{e(t["btn_primary"])}</a><a class="btn btn-s" href="#leistungen">{e(t["btn_secondary"])}</a></div>
- </div><figure><img src="{IMG(IMG_HERO, 900)}" srcset="{IMG(IMG_HERO, 600)} 600w, {IMG(IMG_HERO, 900)} 900w" sizes="(max-width:900px) 100vw, 480px" width="900" height="675" alt="" fetchpriority="high"></figure></div>
+ </div><div class="hcol">{hg_bg}{hg_card}</div></div>
  <div class="facts">{facts}</div>
  <div class="band"><h2>{e(t["problem_h"])}</h2><p>{e(t["problem_p"])}</p></div>
- <h2>{e(t["benefits_h"])}</h2>
+ <h2>{e(t["va_h"])}</h2>
+ <p class="intro">{e(t["va_lead"])}</p>
+ <div class="grid g3 va">{va}</div>
+ <div class="band rep"><h2>{e(t["rep_h"])}</h2><p>{e(t["rep_p"])}</p><p class="note" style="margin-top:10px">{e(t["rep_note"])}</p></div>
+ <h2 class="sub">{e(t["benefits_h"])}</h2>
  <div class="grid g3">{benefits}</div>
  <h2 class="sub">{e(t["expertise_h"])}</h2>
  <div class="chips">{chips}</div>
@@ -224,21 +281,31 @@ def page(t):
  <h2>{e(t["svc_h"])}</h2>
  <p class="intro">{e(t["svc_intro"])}</p>
  <div class="grid g3">{services}</div>
+ <h2 class="sub">{e(t["acc_h"])}</h2>
+ <p class="intro">{e(t["acc_intro"])}</p>
+ <div class="grid g2 acc"><div class="card no"><h3>{e(t["acc_no_h"])}</h3><ul>{acc_no}</ul></div><div class="card main yes"><h3>{e(t["acc_yes_h"])}</h3>{li_check(t["acc_yes"])}</div></div>
  <h2 class="sub">{e(t["process_h"])}</h2>
  <ol class="steps">{steps}</ol>
- <div class="band"><h2>{e(t["conf_h"])}</h2><p>{e(t["conf_p"])}</p></div>
+ <div class="band"><h2>{e(t["conf_h"])}</h2><p>{e(t["conf_p"])}</p><p style="margin-top:10px">{e(t["conf_p2"])}</p></div>
  <p class="note">{e(t["price_note"])}</p>
  <p style="margin-top:18px"><a class="btn btn-p" href="#kontakt">{e(t["cta"])}</a></p>
 </div></section>
 
 <section class="panel" id="werdegang"><div class="wrap">
- <h2>{e(t["bg_h"])}</h2>
- <p class="intro">{e(t["bg_intro"])}</p>
+ <p class="kicker">{e(t["bg_h"])}</p>
+ <h2>{e(t["bg_name"])}</h2>
+ <p class="headline">{e(t["bg_headline"])}</p>
+ <div class="bgintro"><p>{e(t["bg_intro"])}</p><p>{e(t["bg_intro2"])}</p></div>
+ <div class="facts g4f">{bgstats}</div>
+ <h2 class="sub">{e(t["tl_h"])}</h2>
  <ol class="tl">{timeline}</ol>
+ <h2 class="sub">{e(t["meth_h"])}</h2>
+ <div class="chips">{methods}</div>
  <h2 class="sub">{e(t["audit_h"])}</h2>
  <div class="grid g2">{audits}</div>
  <h2 class="sub">{e(t["str_h"])}</h2>
  <div class="grid g4">{strengths}</div>
+ <div class="band" style="margin-bottom:0"><p>{e(t["bg_cta"])}</p><p style="margin-top:14px"><a class="btn btn-p" href="#kontakt">{e(t["cta"])}</a></p></div>
 </div></section>
 
 <section class="panel" id="projekte"><div class="wrap">
@@ -280,7 +347,7 @@ def page(t):
 </div></section>
 
 </main>
-<footer><div class="wrap"><span>&copy; 2026 GG Strategic Partners · {e(t["footer"])}</span><span>{langs.replace(' aria-current="true"', '')}</span></div></footer>
+<footer><div class="wrap"><span>&copy; 2026 GG Strategic Partners · {e(t["footer"])} · <a href="{t["legal_path"]}#impressum" style="margin:0">{e(t["legal_link"])}</a> · <a href="{t["legal_path"]}#datenschutz" style="margin:0">{e(t["privacy_link"])}</a></span><span>{langs.replace(' aria-current="true"', '')}</span></div></footer>
 <script>{JS}</script>
 </body>
 </html>
@@ -298,6 +365,20 @@ h1{{color:#0B2545;font-size:26px;margin:0 0 10px}}p{{color:#5B6677}}a{{display:i
 """
 
 
+def legal(t):
+    rows = lambda items: "".join(f"<div><dt>{e(a)}</dt><dd>{e(b)}</dd></div>" for a, b in items)
+    return f"""<!DOCTYPE html><html lang="{t["lang"]}"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{e(t["legal_title"])} | GG Strategic Partners</title><meta name="robots" content="noindex,follow"><style>{CSS}
+.legal dl{{border:1px solid var(--line);border-radius:var(--r);padding:6px 22px;margin:14px 0 18px}}.legal dl div{{padding:12px 0;border-bottom:1px solid var(--line)}}.legal dl div:last-child{{border:0}}
+.legal dt{{font-weight:700;color:var(--navy)}}.legal dd{{color:var(--ink)}}.legal h2{{margin-top:36px}}</style></head>
+<body><header><div class="wrap top"><a class="brand" href="{t["path"]}">{LOGO}<span>GG Strategic Partners</span></a><a class="btn btn-s" href="{t["path"]}">{e(t["back"])}</a></div></header>
+<main class="wrap legal" style="padding:40px 20px 60px"><h1 style="font-size:32px">{e(t["legal_title"])}</h1>
+<h2 id="impressum">{e(t["imp_h"])}</h2><dl>{rows(t["imp"])}</dl><p class="note">{e(t["imp_note"])}</p>
+<h2 id="datenschutz">{e(t["dp_h"])}</h2><dl>{rows(t["dp"])}</dl><p class="note">{e(t["dp_date"])}</p></main>
+<footer><div class="wrap"><span>&copy; 2026 GG Strategic Partners</span></div></footer></body></html>
+"""
+
+
 def main():
     for t in LANGS:
         out = ROOT / t["path"].strip("/") / "index.html" if t["path"] != "/" else ROOT / "index.html"
@@ -305,7 +386,9 @@ def main():
         out.write_text(page(t), encoding="utf-8")
         name = "success.html" if t["lang"] == "de" else f"success-{t['lang']}.html"
         (ROOT / name).write_text(success(t), encoding="utf-8")
-        print("written", out.relative_to(ROOT), name)
+        lp = ROOT / t["legal_path"].lstrip("/")
+        lp.write_text(legal(t), encoding="utf-8")
+        print("written", out.relative_to(ROOT), name, lp.relative_to(ROOT))
 
 
 if __name__ == "__main__":

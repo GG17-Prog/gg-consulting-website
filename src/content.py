@@ -361,3 +361,483 @@ FR = {
 }
 
 LANGS = [DE, EN, FR]
+
+
+# ---------- Werdegang (ausführlich, aus Lebenslauf) ----------
+DE.update({
+    "bg_h": "Werdegang",
+    "bg_name": "Ghassen Ghodhbani",
+    "bg_headline": "Gründer · B.Eng. Automatisierungstechnik (THM) · über 10 Jahre deutsche Industrie und Automotive-Qualität",
+    "bg_intro": "Ich habe in Deutschland studiert und gearbeitet und danach fünf Jahre die Qualität in einem der größten Automotive-Werke Tunesiens mitverantwortet. Ich weiß, was ein deutscher Qualitätsleiter von seinem Lieferanten erwartet, und ich weiß, wie es in einem tunesischen Werk wirklich läuft.",
+    "bg_intro2": "Genau diese Verbindung nutze ich für Sie: Ich spreche die Sprache Ihrer Zentrale und die Sprache der Linie. Probleme werden vor Ort verstanden, sauber analysiert und auf Deutsch berichtet.",
+    "bg_stats": [("5 Jahre", "Automotive-Qualität bei LEONI Tunesien"), ("3 Jahre", "Robotik-Software in Deutschland"),
+                 ("100 %", "Studium auf Deutsch, in Deutschland"), ("4", "Sprachen: DE, FR, AR, EN")],
+    "tl_h": "Stationen",
+    "timeline": [
+        ("seit 02/2026 · Tunesien", "Gründer", "GG Strategic Partners",
+         ["Lieferanten-Audits und Lieferantenbetreuung für deutsche Unternehmen in Tunesien",
+          "Entwicklung einer ML-basierten Software zur Fehlererkennung"], ["Lieferanten-Audit", "Machine Learning"]),
+        ("03/2023 bis 11/2025 · Tunesien", "Quality Assurance Manager", "LEONI Tunisia",
+         ["Aufbau und Weiterentwicklung des QM-Systems nach ISO 9001 im IATF-16949-Umfeld",
+          "Steuerung von Kunden-, Zertifizierungs- und internen Audits",
+          "KPI-Verantwortung: ppm, Non-Quality-Kosten, Reklamationsquote",
+          "Lieferantenaudits, auch im Ausland; ML-gestützte Fehlererkennung in der Fertigung"],
+         ["ISO 9001", "IATF 16949", "Audits", "KPI"]),
+        ("11/2020 bis 03/2023 · Tunesien", "Expert Quality Customer Interface", "LEONI Tunisia",
+         ["Direkte Kundenschnittstelle zu deutschen Premium-OEMs, auf Deutsch, Englisch und Französisch",
+          "Bearbeitung und Moderation von 8D-Reports und CAPA-Maßnahmen",
+          "Eskalationsmanagement zwischen Werk und deutschen Zentralen",
+          "Qualitätsgespräche mit Tier-1-Kunden auf Managementebene"],
+         ["8D", "CAPA", "Eskalation"]),
+        ("01/2017 bis 09/2019 · Bayreuth", "Software Developer Robotik", "Preccon Robotics GmbH",
+         ["KUKA-Roboterentwicklung: Programmierung und Inbetriebnahme von Roboteranwendungen",
+          "Industrielle Automatisierungssoftware und Industrie-4.0-Konzepte",
+          "Projekte für namhafte deutsche Automobilhersteller und Zulieferer"],
+         ["KUKA", "Automatisierung", "Industrie 4.0"]),
+        ("04/2014 bis 12/2016 · Frankfurt am Main", "Promotion und technischer Support", "Deutsche Telekom",
+         ["Kundenberatung und technische Unterstützung neben dem Studium",
+          "Früher, direkter Kontakt mit anspruchsvollen Premiumkunden"], ["Kundenkommunikation"]),
+        ("Studium · Gießen", "Bachelor of Engineering, Automatisierungstechnik", "Technische Hochschule Mittelhessen (THM)",
+         ["Studium vollständig auf Deutsch in Deutschland",
+          "Schwerpunkte: Regelungstechnik, Robotik, industrielle Software",
+          "Abschlussarbeit zur Wiederholgenauigkeit mit messtechnischer Analyse"], ["Regelungstechnik", "Robotik", "Messtechnik"]),
+        ("Tunesien", "Fachabitur, Technik", "",
+         ["Technische Grundlage und der Entschluss, in Deutschland zu studieren"], []),
+    ],
+    "meth_h": "Methoden und Standards",
+    "methods": ["ISO 9001", "IATF 16949", "Prozessaudit (VDA-6.3-Methodik)", "8D", "CAPA", "FMEA", "QRQC", "Ishikawa / 5 Why", "KPI / ppm", "Python / Machine Learning"],
+    "bg_cta": "Sie möchten wissen, ob ich zu Ihrem Lieferantenproblem passe? Schreiben Sie mir.",
+})
+
+EN.update({
+    "bg_h": "Background",
+    "bg_name": "Ghassen Ghodhbani",
+    "bg_headline": "Founder · B.Eng. Automation Engineering (THM, Germany) · 10+ years in German industry and automotive quality",
+    "bg_intro": "I studied and worked in Germany, then spent five years co-leading quality in one of Tunisia's largest automotive plants. I know what a German head of quality expects from a supplier, and I know how a Tunisian plant really works.",
+    "bg_intro2": "That is exactly what I bring to you: I speak the language of your headquarters and the language of the line. Problems are understood on site, analysed properly and reported clearly.",
+    "bg_stats": [("5 years", "automotive quality at LEONI Tunisia"), ("3 years", "robotics software in Germany"),
+                 ("100 %", "degree in German, in Germany"), ("4", "languages: DE, FR, AR, EN")],
+    "tl_h": "Career",
+    "timeline": [
+        ("since 02/2026 · Tunisia", "Founder", "GG Strategic Partners",
+         ["Supplier audits and supplier support for German and European companies in Tunisia",
+          "Development of ML-based defect detection software"], ["Supplier audit", "Machine learning"]),
+        ("03/2023 to 11/2025 · Tunisia", "Quality Assurance Manager", "LEONI Tunisia",
+         ["Built and developed the ISO 9001 quality system in an IATF 16949 environment",
+          "Managed customer, certification and internal audits",
+          "KPI responsibility: ppm, cost of non-quality, complaint rate",
+          "Supplier audits, including abroad; ML-supported defect detection in production"],
+         ["ISO 9001", "IATF 16949", "Audits", "KPI"]),
+        ("11/2020 to 03/2023 · Tunisia", "Expert Quality Customer Interface", "LEONI Tunisia",
+         ["Direct customer interface to German premium OEMs, in German, English and French",
+          "Handling and moderation of 8D reports and CAPA actions",
+          "Escalation management between plant and German headquarters",
+          "Quality reviews with tier-1 customers at management level"],
+         ["8D", "CAPA", "Escalation"]),
+        ("01/2017 to 09/2019 · Bayreuth, Germany", "Robotics Software Developer", "Preccon Robotics GmbH",
+         ["KUKA robot development: programming and commissioning of robot applications",
+          "Industrial automation software and Industry 4.0 concepts",
+          "Projects for leading German carmakers and suppliers"],
+         ["KUKA", "Automation", "Industry 4.0"]),
+        ("04/2014 to 12/2016 · Frankfurt, Germany", "Promotion and technical support", "Deutsche Telekom",
+         ["Customer advice and technical support alongside studies",
+          "Early, direct contact with demanding premium customers"], ["Customer communication"]),
+        ("Studies · Giessen, Germany", "Bachelor of Engineering, Automation Engineering", "Technische Hochschule Mittelhessen (THM)",
+         ["Degree completed entirely in German, in Germany",
+          "Focus: control engineering, robotics, industrial software",
+          "Thesis on repeatability with measurement analysis"], ["Control engineering", "Robotics", "Metrology"]),
+        ("Tunisia", "Technical high-school diploma", "",
+         ["Technical foundation and the decision to study in Germany"], []),
+    ],
+    "meth_h": "Methods and standards",
+    "methods": ["ISO 9001", "IATF 16949", "Process audit (VDA 6.3 method)", "8D", "CAPA", "FMEA", "QRQC", "Ishikawa / 5 Why", "KPI / ppm", "Python / machine learning"],
+    "bg_cta": "Want to know whether I am the right fit for your supplier issue? Write to me.",
+})
+
+FR.update({
+    "bg_h": "Parcours",
+    "bg_name": "Ghassen Ghodhbani",
+    "bg_headline": "Fondateur · Bachelor of Engineering en automatisation (THM, Allemagne) · plus de 10 ans dans l'industrie allemande et la qualité automobile",
+    "bg_intro": "J'ai étudié et travaillé en Allemagne, puis co-dirigé pendant cinq ans la qualité dans l'une des plus grandes usines automobiles de Tunisie. Je sais ce qu'un responsable qualité allemand attend de son fournisseur, et je sais comment fonctionne réellement une usine tunisienne.",
+    "bg_intro2": "C'est ce lien que je mets à votre service : je parle la langue de votre siège et celle de la ligne. Les problèmes sont compris sur site, analysés avec rigueur et rapportés clairement.",
+    "bg_stats": [("5 ans", "qualité automobile chez LEONI Tunisie"), ("3 ans", "logiciel robotique en Allemagne"),
+                 ("100 %", "études en allemand, en Allemagne"), ("4", "langues : DE, FR, AR, EN")],
+    "tl_h": "Étapes",
+    "timeline": [
+        ("depuis 02/2026 · Tunisie", "Fondateur", "GG Strategic Partners",
+         ["Audits et suivi fournisseurs pour les entreprises allemandes et européennes en Tunisie",
+          "Développement d'un logiciel de détection de défauts par apprentissage automatique"], ["Audit fournisseur", "Machine learning"]),
+        ("03/2023 à 11/2025 · Tunisie", "Quality Assurance Manager", "LEONI Tunisia",
+         ["Mise en place et évolution du système qualité ISO 9001 dans un environnement IATF 16949",
+          "Pilotage des audits clients, de certification et internes",
+          "Responsabilité KPI : ppm, coûts de non-qualité, taux de réclamation",
+          "Audits fournisseurs, y compris à l'étranger ; détection de défauts assistée par ML"],
+         ["ISO 9001", "IATF 16949", "Audits", "KPI"]),
+        ("11/2020 à 03/2023 · Tunisie", "Expert Quality Customer Interface", "LEONI Tunisia",
+         ["Interface directe avec des constructeurs premium allemands, en allemand, anglais et français",
+          "Traitement et animation des rapports 8D et des actions CAPA",
+          "Gestion des escalades entre usine et sièges allemands",
+          "Revues qualité avec des clients de rang 1 au niveau management"],
+         ["8D", "CAPA", "Escalade"]),
+        ("01/2017 à 09/2019 · Bayreuth, Allemagne", "Développeur logiciel robotique", "Preccon Robotics GmbH",
+         ["Développement robotique KUKA : programmation et mise en service d'applications robotiques",
+          "Logiciels d'automatisation industrielle et concepts Industrie 4.0",
+          "Projets pour de grands constructeurs et équipementiers allemands"],
+         ["KUKA", "Automatisation", "Industrie 4.0"]),
+        ("04/2014 à 12/2016 · Francfort, Allemagne", "Promotion et support technique", "Deutsche Telekom",
+         ["Conseil client et support technique en parallèle des études",
+          "Premier contact direct avec une clientèle premium exigeante"], ["Communication client"]),
+        ("Études · Giessen, Allemagne", "Bachelor of Engineering en automatisation", "Technische Hochschule Mittelhessen (THM)",
+         ["Études entièrement en allemand, en Allemagne",
+          "Spécialités : automatique, robotique, logiciels industriels",
+          "Mémoire sur la répétabilité avec analyse métrologique"], ["Automatique", "Robotique", "Métrologie"]),
+        ("Tunisie", "Baccalauréat technique", "",
+         ["Base technique et décision d'étudier en Allemagne"], []),
+    ],
+    "meth_h": "Méthodes et normes",
+    "methods": ["ISO 9001", "IATF 16949", "Audit process (méthode VDA 6.3)", "8D", "CAPA", "AMDEC", "QRQC", "Ishikawa / 5 Pourquoi", "KPI / ppm", "Python / machine learning"],
+    "bg_cta": "Vous voulez savoir si mon profil correspond à votre problème fournisseur ? Écrivez-moi.",
+})
+
+
+# ---------- Mehrwert, Vertraulichkeit/Referenzen, Rechtliches ----------
+DE.update({
+    "va_h": "Ihr Mehrwert",
+    "va_lead": "Ich kenne beide Seiten: die Erwartungen einer deutschen Qualitätszentrale und die Realität im tunesischen Werk.",
+    "va": [("Deutsche Erwartung", "Studium und Berufsjahre in Deutschland. Ich weiß, was Ihre Zentrale von einem Lieferanten erwartet, und berichte so, wie Sie es gewohnt sind."),
+           ("Tunesische Werksrealität", "Fünf Jahre Qualitätsverantwortung in einem großen Automotive-Werk. Ich verstehe Abläufe, Menschen und Sprache an der Linie."),
+           ("Ergebnis für Sie", "Probleme werden schneller verstanden, Maßnahmen greifen, und Sie sparen Reisen, Zeit und Eskalationen.")],
+    "conf_p": "Alle Informationen, Daten und Befunde behandeln wir vertraulich. Auf Wunsch arbeiten wir mit Geheimhaltungsvereinbarung (NDA). Berichte gehen ausschließlich an den Auftraggeber.",
+    "conf_p2": "Diese Diskretion ist gelebte Praxis: Über Jahre habe ich mit hoch angesehenen deutschen Premium-OEMs und Tier-1-Zulieferern zusammengearbeitet und mir dort einen sehr guten Ruf erarbeitet. Deshalb nennen wir keine Kundennamen öffentlich. Referenzen erhalten Sie gern auf Anfrage.",
+    "legal_link": "Impressum", "privacy_link": "Datenschutz", "legal_path": "/impressum.html",
+    "legal_title": "Impressum und Datenschutz",
+    "imp_h": "Impressum",
+    "imp": [("Anbieter", "Ghassen Ghodhbani, GG Strategic Partners (Unternehmen in Gründung, künftig GG Strategic Partners SUARL)"),
+            ("Anschrift", "29, Rue Abou Oubaida Ibn El Jarrah, El Mourouj, Ben Arous, Tunesien"),
+            ("Kontakt", "E-Mail: ghodhbani.info@gmail.com · Telefon: +216 51 446 821"),
+            ("Registereintrag", "Registre National des Entreprises (RNE), Tunesien: Identifiant unique folgt nach Eintragung"),
+            ("Verantwortlich für den Inhalt", "Ghassen Ghodhbani, Anschrift wie oben")],
+    "imp_note": "Haftung für Links: Für Inhalte externer Seiten sind ausschließlich deren Betreiber verantwortlich.",
+    "dp_h": "Datenschutz",
+    "dp": [("Verantwortlicher", "Ghassen Ghodhbani, GG Strategic Partners, Anschrift und Kontakt siehe Impressum."),
+           ("Hosting", "Diese Webseite wird bei Netlify, Inc. (USA) gehostet. Beim Aufruf verarbeitet Netlify technisch notwendige Daten wie IP-Adresse, Datum, Uhrzeit und aufgerufene Seite, um die Seite auszuliefern und abzusichern."),
+           ("Kontaktformular", "Wenn Sie uns über das Formular schreiben, speichern wir Ihre Angaben (Name, Unternehmen, E-Mail, Telefon, Nachricht) über Netlify Forms und erhalten sie per E-Mail. Wir nutzen sie ausschließlich zur Bearbeitung Ihrer Anfrage und geben sie nicht an Dritte weiter."),
+           ("Bilder", "Einige Bilder werden vom Bilddienst Unsplash geladen. Dabei wird Ihre IP-Adresse an Unsplash übermittelt."),
+           ("Keine Cookies, kein Tracking", "Wir setzen keine Cookies, keine Analyse-Werkzeuge und keine Werbe-Tracker ein."),
+           ("Speicherdauer", "Anfragen löschen wir, sobald sie abschließend bearbeitet sind und keine gesetzlichen Aufbewahrungspflichten bestehen."),
+           ("Ihre Rechte", "Sie können jederzeit Auskunft über Ihre gespeicherten Daten verlangen sowie deren Berichtigung oder Löschung. Schreiben Sie dazu an die im Impressum genannte Adresse. Es gelten das tunesische Datenschutzgesetz (Loi organique n° 2004-63) und, soweit anwendbar, die EU-Datenschutz-Grundverordnung.")],
+    "dp_date": "Stand: Dezember 2026",
+    "back": "Zurück zur Startseite",
+})
+EN.update({
+    "va_h": "Your added value",
+    "va_lead": "I know both sides: the expectations of a German quality headquarters and the reality of a Tunisian plant.",
+    "va": [("German expectations", "Studies and years of work in Germany. I know what your headquarters expects from a supplier and report the way you are used to."),
+           ("Tunisian plant reality", "Five years of quality responsibility in a large automotive plant. I understand the processes, the people and the language on the line."),
+           ("Result for you", "Problems are understood faster, actions take effect, and you save travel, time and escalations.")],
+    "conf_p2": "This discretion is a long-standing practice: over many years I have worked with highly regarded German premium OEMs and tier-1 suppliers and built an excellent reputation with them. That is why we never name clients publicly. References are available on request.",
+    "legal_link": "Legal notice", "privacy_link": "Privacy", "legal_path": "/en/legal.html",
+    "legal_title": "Legal notice and privacy",
+    "imp_h": "Legal notice",
+    "imp": [("Provider", "Ghassen Ghodhbani, GG Strategic Partners (company in formation, future GG Strategic Partners SUARL)"),
+            ("Address", "29, Rue Abou Oubaida Ibn El Jarrah, El Mourouj, Ben Arous, Tunisia"),
+            ("Contact", "Email: ghodhbani.info@gmail.com · Phone: +216 51 446 821"),
+            ("Registration", "Registre National des Entreprises (RNE), Tunisia: unique identifier to follow after registration"),
+            ("Responsible for content", "Ghassen Ghodhbani, address as above")],
+    "imp_note": "Links: the operators of external sites are solely responsible for their content.",
+    "dp_h": "Privacy",
+    "dp": [("Controller", "Ghassen Ghodhbani, GG Strategic Partners, see legal notice for address and contact."),
+           ("Hosting", "This website is hosted by Netlify, Inc. (USA). When you visit, Netlify processes technically necessary data such as IP address, date, time and page requested in order to deliver and secure the site."),
+           ("Contact form", "If you write to us via the form, your details (name, company, email, phone, message) are stored via Netlify Forms and sent to us by email. We use them only to handle your request and do not pass them on."),
+           ("Images", "Some images are loaded from the Unsplash image service, which receives your IP address."),
+           ("No cookies, no tracking", "We use no cookies, no analytics and no advertising trackers."),
+           ("Retention", "We delete requests once they have been fully handled and no legal retention obligations apply."),
+           ("Your rights", "You may request access to, correction or deletion of your data at any time by writing to the address in the legal notice. Tunisian data protection law (Organic Law No. 2004-63) and, where applicable, the EU GDPR apply.")],
+    "dp_date": "Last updated: December 2026",
+    "back": "Back to home page",
+})
+FR.update({
+    "va_h": "Votre valeur ajoutée",
+    "va_lead": "Je connais les deux côtés : les attentes d'un siège qualité allemand et la réalité d'une usine tunisienne.",
+    "va": [("Les attentes allemandes", "Études et années de travail en Allemagne. Je sais ce que votre siège attend d'un fournisseur et je rapporte comme vous en avez l'habitude."),
+           ("La réalité de l'usine tunisienne", "Cinq ans de responsabilité qualité dans une grande usine automobile. Je comprends les process, les équipes et la langue de la ligne."),
+           ("Le résultat pour vous", "Les problèmes sont compris plus vite, les actions sont efficaces, et vous économisez déplacements, temps et escalades.")],
+    "conf_p2": "Cette discrétion est une pratique de longue date : pendant des années, j'ai travaillé avec des constructeurs premium allemands et des équipementiers de rang 1 très réputés, auprès desquels je me suis construit une excellente réputation. C'est pourquoi nous ne citons jamais de clients publiquement. Références disponibles sur demande.",
+    "legal_link": "Mentions légales", "privacy_link": "Confidentialité", "legal_path": "/fr/mentions-legales.html",
+    "legal_title": "Mentions légales et confidentialité",
+    "imp_h": "Mentions légales",
+    "imp": [("Éditeur", "Ghassen Ghodhbani, GG Strategic Partners (société en cours de création, future GG Strategic Partners SUARL)"),
+            ("Adresse", "29, Rue Abou Oubaida Ibn El Jarrah, El Mourouj, Ben Arous, Tunisie"),
+            ("Contact", "E-mail : ghodhbani.info@gmail.com · Téléphone : +216 51 446 821"),
+            ("Immatriculation", "Registre National des Entreprises (RNE), Tunisie : identifiant unique communiqué après immatriculation"),
+            ("Responsable de la publication", "Ghassen Ghodhbani, adresse ci-dessus")],
+    "imp_note": "Liens : les exploitants des sites externes sont seuls responsables de leur contenu.",
+    "dp_h": "Confidentialité",
+    "dp": [("Responsable du traitement", "Ghassen Ghodhbani, GG Strategic Partners, adresse et contact dans les mentions légales."),
+           ("Hébergement", "Ce site est hébergé par Netlify, Inc. (États-Unis). Lors de votre visite, Netlify traite les données techniquement nécessaires (adresse IP, date, heure, page consultée) pour fournir et sécuriser le site."),
+           ("Formulaire de contact", "Si vous nous écrivez via le formulaire, vos données (nom, entreprise, e-mail, téléphone, message) sont enregistrées via Netlify Forms et nous sont transmises par e-mail. Nous les utilisons uniquement pour traiter votre demande et ne les transmettons pas à des tiers."),
+           ("Images", "Certaines images sont chargées depuis le service Unsplash, qui reçoit votre adresse IP."),
+           ("Pas de cookies, pas de suivi", "Nous n'utilisons ni cookies, ni outils d'analyse, ni traceurs publicitaires."),
+           ("Durée de conservation", "Nous supprimons les demandes une fois traitées, sauf obligation légale de conservation."),
+           ("Vos droits", "Vous pouvez à tout moment demander l'accès, la rectification ou la suppression de vos données en écrivant à l'adresse indiquée dans les mentions légales. La loi organique n° 2004-63 relative à la protection des données personnelles et, le cas échéant, le RGPD s'appliquent.")],
+    "dp_date": "Mise à jour : décembre 2026",
+    "back": "Retour à l'accueil",
+})
+EN["conf_p"] = EN["conf_p"]; FR["conf_p"] = FR["conf_p"]
+
+
+# ---------- Projekte: Messanalyse ist abgeschlossen ----------
+DE["projects"] = [DE["projects"][0], ("Abgeschlossen", "Systematische Messanalyse zur Wiederholgenauigkeit",
+    "Projekt aus der Abschlussarbeit und der Zeit bei Preccon Robotics: systematische Analyse der Wiederholgenauigkeit mit eigenen Messverfahren und Diagrammen.")]
+EN["projects"] = [EN["projects"][0], ("Completed", "Systematic repeatability measurement analysis",
+    "Project from my thesis and my time at Preccon Robotics: systematic analysis of repeatability with dedicated measurement methods and charts.")]
+FR["projects"] = [FR["projects"][0], ("Terminé", "Analyse systématique de la répétabilité",
+    "Projet issu de mon mémoire et de mon passage chez Preccon Robotics : analyse systématique de la répétabilité avec des méthodes de mesure et des diagrammes dédiés.")]
+
+
+# ---------- ML-Projekt genauer, Arbeitsfeld Fehleranalyse ----------
+DE["projects"][0] = ("Aktiv", "Kabelbaum-QA: ML-basierte Fehlererkennung",
+    "Software, die Prüfprotokolle elektrischer Kabelbaum-Prüftische auswertet. Ein Machine-Learning-Modell stuft jeden Prüfling als OK, Risiko oder NOK ein, erkennt wiederkehrende Fehlerbilder wie Unterbrechung, Kurzschluss oder fehlende Komponenten und unterscheidet echte Produktfehler von Prüftisch-Problemen wie verschlissenen Prüfnadeln. Die Software läuft lokal im Werk, ohne Cloud: Ihre Produktionsdaten bleiben im Haus.")
+EN["projects"][0] = ("Active", "Wire harness QA: ML-based defect detection",
+    "Software that analyses test reports from electrical wire harness test benches. A machine learning model classifies every unit as OK, risk or NOK, detects recurring fault patterns such as opens, shorts or missing components, and separates genuine product defects from test bench issues such as worn test pins. It runs locally in the plant, without the cloud: your production data stays in-house.")
+FR["projects"][0] = ("Actif", "QA faisceaux : détection de défauts par ML",
+    "Logiciel qui analyse les rapports des bancs de test électrique de faisceaux. Un modèle d'apprentissage automatique classe chaque pièce en OK, risque ou NOK, détecte les défauts récurrents comme les circuits ouverts, courts-circuits ou composants absents, et distingue les vrais défauts produit des problèmes de banc comme des pointes de test usées. Il fonctionne en local dans l'usine, sans cloud : vos données de production restent chez vous.")
+for L, old, new in [(DE, "Fehlervermeidung", "Fehleranalyse und Ursachenabstellung"),
+                    (EN, "Defect prevention", "Failure analysis and root cause elimination"),
+                    (FR, "Prévention des défauts", "Analyse de défaillance et élimination des causes")]:
+    L["gallery"] = [new if g == old else g for g in L["gallery"]]
+
+
+# ---------- Arbeitsfelder qualitätsbezogen, Hero-Grafik ----------
+DE["gallery"] = [
+    ("Crimp-Qualität", "Schliffbildanalyse, Crimphöhe, Auszugskraft und Werkzeugzustand."),
+    ("Ultraschallschweißen", "Knotenqualität, Abzugsprüfung und Überwachung der Prozessparameter."),
+    ("Löten", "Bewertung von Lötstellen, Prozessparameter und typische Fehlerbilder."),
+    ("Schrumpfprozesse", "Positionierung, Dichtheit und Schrumpfparameter von Schrumpfschläuchen."),
+    ("Elektrische Prüfung", "Auswertung von Prüftisch-Protokollen: Unterbrechung, Kurzschluss, Pseudofehler."),
+    ("Fehleranalyse und Ursachenabstellung", "8D, Ishikawa und 5 Why bis zum Wirksamkeitsnachweis."),
+    ("Prozess- und Auslandsaudits", "Lieferanten- und Prozessaudits vor Ort, im In- und Ausland."),
+    ("Integriertes Managementsystem (IMS)", "Aufbau und Weiterentwicklung von QM-Systemen nach ISO 9001 im IATF-16949-Umfeld."),
+    ("Qualitätsdaten und Kennzahlen", "ppm, Non-Quality-Kosten, Reklamationsquote; KPI-Dashboards und ML-Auswertung."),
+]
+EN["gallery"] = [
+    ("Crimp quality", "Cross-section analysis, crimp height, pull-out force and tool condition."),
+    ("Ultrasonic welding", "Splice quality, peel and pull testing, monitoring of process parameters."),
+    ("Soldering", "Solder joint assessment, process parameters and typical defect patterns."),
+    ("Heat-shrink processes", "Positioning, sealing and shrink parameters of heat-shrink tubing."),
+    ("Electrical testing", "Analysis of test bench reports: opens, shorts, false failures."),
+    ("Failure analysis and root cause elimination", "8D, Ishikawa and 5 Why through to proof of effectiveness."),
+    ("Process audits and audits abroad", "Supplier and process audits on site, at home and abroad."),
+    ("Integrated management system (IMS)", "Building and developing ISO 9001 quality systems in an IATF 16949 environment."),
+    ("Quality data and KPIs", "ppm, cost of non-quality, complaint rate; KPI dashboards and ML analysis."),
+]
+FR["gallery"] = [
+    ("Qualité du sertissage", "Analyse de coupe micrographique, hauteur de sertissage, force d'arrachement et état des outils."),
+    ("Soudage par ultrasons", "Qualité des épissures, essais de pelage et d'arrachement, suivi des paramètres."),
+    ("Brasage", "Évaluation des brasures, paramètres process et défauts typiques."),
+    ("Thermorétraction", "Positionnement, étanchéité et paramètres des gaines thermorétractables."),
+    ("Test électrique", "Analyse des rapports de banc de test : circuits ouverts, courts-circuits, faux rejets."),
+    ("Analyse de défaillance et élimination des causes", "8D, Ishikawa et 5 Pourquoi jusqu'à la preuve d'efficacité."),
+    ("Audits process et à l'étranger", "Audits fournisseurs et process sur site, en Tunisie et à l'étranger."),
+    ("Système de management intégré (SMI)", "Mise en place et évolution de systèmes qualité ISO 9001 en environnement IATF 16949."),
+    ("Données qualité et indicateurs", "ppm, coûts de non-qualité, taux de réclamation ; tableaux de bord KPI et analyse ML."),
+]
+DE["hero_g"] = {"de": "Deutschland", "de_s": "Ihre Zentrale", "tn": "Tunesien", "tn_s": "Ihr Lieferant", "mid": "Wir vor Ort",
+                "card": "Lieferanten-Audit", "ppm": "ppm-Verlauf (Beispiel)", "c1": "Ursache gefunden", "c2": "Maßnahmen umgesetzt", "c3": "Wirksamkeit nachgewiesen"}
+EN["hero_g"] = {"de": "Germany", "de_s": "Your headquarters", "tn": "Tunisia", "tn_s": "Your supplier", "mid": "Us on site",
+                "card": "Supplier audit", "ppm": "ppm trend (example)", "c1": "Root cause found", "c2": "Actions implemented", "c3": "Effectiveness verified"}
+FR["hero_g"] = {"de": "Allemagne", "de_s": "Votre siège", "tn": "Tunisie", "tn_s": "Votre fournisseur", "mid": "Nous sur site",
+                "card": "Audit fournisseur", "ppm": "Évolution ppm (exemple)", "c1": "Cause racine identifiée", "c2": "Actions mises en place", "c3": "Efficacité vérifiée"}
+
+
+# ---------- IMS-Projekt (aktive Mitwirkung bei LEONI) ----------
+DE["projects"].append(("Abgeschlossen · Mitwirkung", "Integriertes Managementsystem (IMS) bei LEONI",
+    "Aktive Mitarbeit an der Einführung des IMS auf Werksebene: Qualität (IATF 16949 / ISO 9001), Umwelt (ISO 14001) und Arbeitsschutz (ISO 45001) in einem gemeinsamen Prozessmodell. Mitwirkung an Prozessbeschreibungen, lokalen Standards, Schulungen und der Vorbereitung auf Zertifizierungsaudits."))
+EN["projects"].append(("Completed · contributor", "Integrated management system (IMS) at LEONI",
+    "Active contribution to rolling out the IMS at plant level: quality (IATF 16949 / ISO 9001), environment (ISO 14001) and occupational health and safety (ISO 45001) in one shared process model. Contributed to process descriptions, local standards, training and certification audit preparation."))
+FR["projects"].append(("Terminé · contributeur", "Système de management intégré (SMI) chez LEONI",
+    "Participation active au déploiement du SMI au niveau usine : qualité (IATF 16949 / ISO 9001), environnement (ISO 14001) et santé-sécurité (ISO 45001) dans un modèle de processus commun. Contribution aux descriptions de processus, standards locaux, formations et à la préparation des audits de certification."))
+for L, txt in [(DE, "Mitwirkung am Integrierten Managementsystem: Qualität, Umwelt und Arbeitsschutz nach IATF 16949, ISO 14001 und ISO 45001."),
+               (EN, "Contribution to the integrated management system: quality, environment and safety to IATF 16949, ISO 14001 and ISO 45001."),
+               (FR, "Contribution au système de management intégré : qualité, environnement et sécurité selon IATF 16949, ISO 14001 et ISO 45001.")]:
+    L["gallery"][7] = (L["gallery"][7][0], txt)
+    L["timeline"][1][3].insert(1, {"de": "Aktive Mitwirkung an der Einführung des Integrierten Managementsystems (IMS) auf Werksebene",
+                                   "en": "Active contribution to the plant-level rollout of the integrated management system (IMS)",
+                                   "fr": "Participation active au déploiement du système de management intégré (SMI) au niveau usine"}[L["lang"]])
+
+
+# ---------- Audits stärker, Schwerpunkte menschlich ----------
+DE["audits"] = [
+    ("Als Auditor", "Lieferanten- und Prozessaudits im In- und Ausland, darunter bei internationalen Automotive-Zulieferern in Nordafrika. Kritische Abweichungen erkannt, sauber belegt und bis zur nachgewiesenen Abstellung verfolgt."),
+    ("Als Auditierter", "Als QM-Verantwortlicher zahlreiche Kunden-, Zertifizierungs- und interne Audits vorbereitet, begleitet und bestanden, auch ohne Abweichungen. Ich weiß, worauf ein Auditor achtet."),
+]
+EN["audits"] = [
+    ("As auditor", "Supplier and process audits at home and abroad, including at international automotive suppliers in North Africa. Critical nonconformities identified, properly documented and followed up until verified closure."),
+    ("As auditee", "As head of quality, prepared, hosted and passed numerous customer, certification and internal audits, including without findings. I know what an auditor looks for."),
+]
+FR["audits"] = [
+    ("En tant qu'auditeur", "Audits fournisseurs et process en Tunisie et à l'étranger, notamment chez des équipementiers automobiles internationaux en Afrique du Nord. Écarts critiques identifiés, documentés et suivis jusqu'à leur clôture vérifiée."),
+    ("En tant qu'audité", "En tant que responsable qualité, préparation et réussite de nombreux audits clients, de certification et internes, y compris sans écart. Je sais ce qu'un auditeur regarde."),
+]
+DE["str_h"] = "Wie ich arbeite"
+DE["strengths"] = [
+    ("Ich bringe alle an einen Tisch", "Werk, Kunde und Zulieferer: Ich koordiniere in vier Sprachen, führe klare Meetings und halte die Kommunikationswege kurz."),
+    ("Ich entscheide auf Basis von Fakten", "Daten, Ursache, Entscheidung. Auch unter Zeitdruck bleibe ich sachlich und nachvollziehbar."),
+    ("Ich grenze Serienfehler schnell ein", "Betroffene Lose isolieren, Ihren Kunden schützen, dann die Ursache abstellen."),
+    ("Ich bleibe ruhig, wenn es brennt", "In Krisen stelle ich die Kommunikation zwischen Werk und Kunde wieder her und schaffe Vertrauen."),
+]
+EN["str_h"] = "How I work"
+EN["strengths"] = [
+    ("I bring everyone to the table", "Plant, customer and supplier: I coordinate in four languages, run clear meetings and keep communication lines short."),
+    ("I decide based on facts", "Data, root cause, decision. Even under time pressure I stay objective and transparent."),
+    ("I contain serial defects fast", "Isolate affected batches, protect your customer, then eliminate the cause."),
+    ("I stay calm under pressure", "In a crisis I restore communication between plant and customer and rebuild trust."),
+]
+FR["str_h"] = "Ma façon de travailler"
+FR["strengths"] = [
+    ("Je réunis tout le monde autour de la table", "Usine, client et fournisseur : je coordonne en quatre langues, j'anime des réunions claires et je raccourcis les circuits de communication."),
+    ("Je décide sur la base des faits", "Données, cause racine, décision. Même sous pression, je reste factuel et transparent."),
+    ("Je confine vite les défauts série", "Isoler les lots concernés, protéger votre client, puis éliminer la cause."),
+    ("Je garde mon calme en situation de crise", "En crise, je rétablis la communication entre l'usine et le client et je reconstruis la confiance."),
+]
+for L, txt in [(DE, "Lieferanten- und Prozessaudits im In- und Ausland, mit belegten Befunden und Verfolgung bis zur Abstellung."),
+               (EN, "Supplier and process audits at home and abroad, with documented findings followed up until closure."),
+               (FR, "Audits fournisseurs et process en Tunisie et à l'étranger, constats documentés et suivis jusqu'à clôture.")]:
+    L["gallery"][6] = (L["gallery"][6][0], txt)
+
+
+# ---------- Unterzeile neben dem Logo ----------
+DE["brand_sub"] = "Qualitätspartner deutscher Unternehmen in Tunesien"
+EN["brand_sub"] = "Quality partner for German companies in Tunisia"
+FR["brand_sub"] = "Partenaire qualité des entreprises allemandes en Tunisie"
+
+
+# ---------- Hero-Karte: 8D-Fortschritt statt ppm ----------
+DE["hero_g"].update({"sub": "Werk in Tunesien · Bericht auf Deutsch", "foot": "Status: wirksam abgestellt"})
+EN["hero_g"].update({"sub": "Plant in Tunisia · report in German or English", "foot": "Status: effectively resolved"})
+FR["hero_g"].update({"sub": "Usine en Tunisie · rapport en allemand ou français", "foot": "Statut : résolu et vérifié"})
+
+
+# ---------- Neuausrichtung: Kommunikation, akzeptierte Analysen, Anläufe/Krisen ----------
+DE.update({
+    "hero_sub": "Lieferanten-Audits, belastbare Ursachenanalysen und klare Kommunikation zwischen Ihrer Zentrale und dem Werk. Deutschsprachig, schnell und fachlich fundiert.",
+    "hero_g": {"de": "Deutschland", "de_s": "Ihre Zentrale", "tn": "Tunesien", "tn_s": "Ihr Lieferant",
+               "card": "Ursachenanalyse", "sub": "Lieferant in Tunesien · Bericht auf Deutsch",
+               "lv": [("Ebene 1", "Warum ist der Fehler entstanden?"), ("Ebene 2", "Warum wurde er nicht entdeckt?"), ("Ebene 3", "Warum war das im System möglich?")],
+               "foot": "Vom Kunden akzeptiert"},
+    "services": [
+        ("Kernleistung", "Lieferanten-Audit und Lieferantenbetreuung",
+         "Ihr Auge vor Ort: Wir sehen, was im Bericht fehlt, und sorgen für klare Kommunikation zwischen Ihrer Zentrale und dem Werk.",
+         ["Prozess- und Lieferantenaudits vor Ort", "Klare Kommunikationswege zwischen Zentrale, Werk und Lieferant",
+          "Ursachenanalyse auf mehreren Ebenen: Entstehung, Nichtentdeckung, System", "Belastbare Beweise statt Vermutungen",
+          "Prüfung vor Ort, ob Maßnahmen wirklich greifen", "Schneller, klarer Bericht auf Deutsch"]),
+        ("Wenn es darauf ankommt", "Anläufe, Produktänderungen und Krisen",
+         "Dort, wo unser Einsatz am stärksten spürbar ist.",
+         ["Begleitung bei Neuanläufen und Produktänderungen", "Schnelle Präsenz bei Serienfehlern und Eskalationen",
+          "Fehlereingrenzung, damit Ihr Kunde geschützt bleibt", "Wiederaufbau der Kommunikation zwischen Werk und Kunde"]),
+        ("Auf Anfrage", "Fachliche Verstärkung",
+         "Wenn Ihr Lieferant zusätzliche Unterstützung braucht.",
+         ["Bereitstellung von 2 bis 3 Fachingenieuren", "Schwerpunkt Montage, Crimpen, Ultraschallschweißen",
+          "Unterstützung bei 8D-Berichten, damit sie beim deutschen Kunden bestehen", "Einarbeitung des lokalen Teams"]),
+    ],
+    "acc_h": "Analysen, die beim deutschen Kunden bestehen",
+    "acc_intro": "Viele Analysen und 8D-Berichte aus Werken werden vom deutschen Kunden abgelehnt. Unsere Analysen werden in den allermeisten Fällen akzeptiert, weil wir die deutsche Erwartung kennen.",
+    "acc_no_h": "Typische Ablehnungsgründe",
+    "acc_no": ["Fehlende Informationen", "Keine glaubhafte Ursache", "Keine soliden Beweise", "Schwache Korrekturmaßnahmen"],
+    "acc_yes_h": "Unser Ansatz",
+    "acc_yes": ["Vollständige Fakten, sauber strukturiert", "Ursache auf zwei bis drei Ebenen, denn Fehler haben selten nur einen Grund", "Belege aus dem Werk: Daten, Fotos, Messungen", "Maßnahmen, die an der Ursache ansetzen und nachweislich wirken"],
+    "process": [
+        ("Briefing", "Kurzes Gespräch zu Lieferant, Problem und Ziel."),
+        ("Vor Ort", "Wir sehen uns Prozess und Produkt im Werk an."),
+        ("Ursache", "Analyse auf mehreren Ebenen, mit Beweisen."),
+        ("Abstimmung", "Klare Kommunikation zwischen Werk und Ihnen."),
+        ("Bericht", "Schnell, klar und auf Deutsch."),
+    ],
+})
+DE["benefits"][3] = ("Analysen, die überzeugen", "Ursache auf mehreren Ebenen, belegt und vom Kunden akzeptiert.")
+
+EN.update({
+    "hero_sub": "Supplier audits, solid root cause analyses and clear communication between your headquarters and the plant. German-speaking, fast and technically sound.",
+    "hero_g": {"de": "Germany", "de_s": "Your headquarters", "tn": "Tunisia", "tn_s": "Your supplier",
+               "card": "Root cause analysis", "sub": "Supplier in Tunisia · report in German or English",
+               "lv": [("Level 1", "Why did the defect occur?"), ("Level 2", "Why was it not detected?"), ("Level 3", "Why did the system allow it?")],
+               "foot": "Accepted by the customer"},
+    "services": [
+        ("Core service", "Supplier audit and supplier support",
+         "Your eyes on the ground: we see what is missing from the report and keep communication clear between your headquarters and the plant.",
+         ["Process and supplier audits on site", "Clear communication lines between headquarters, plant and supplier",
+          "Multi-level root cause analysis: occurrence, non-detection, system", "Solid evidence instead of assumptions",
+          "On-site check that actions really work", "Fast, clear report"]),
+        ("When it matters", "Launches, product changes and crises",
+         "Where our work makes the biggest difference.",
+         ["Support for new launches and product changes", "Fast presence for serial defects and escalations",
+          "Containment so your customer stays protected", "Restoring communication between plant and customer"]),
+        ("On request", "Specialist reinforcement",
+         "When your supplier needs extra support.",
+         ["2 to 3 specialist engineers available", "Focus on assembly, crimping, ultrasonic welding",
+          "Support with 8D reports so they hold up with German customers", "Training of the local team"]),
+    ],
+    "acc_h": "Analyses that hold up with German customers",
+    "acc_intro": "Many analyses and 8D reports from plants are rejected by German customers. Ours are accepted in the vast majority of cases, because we know what German customers expect.",
+    "acc_no_h": "Typical reasons for rejection",
+    "acc_no": ["Missing information", "No credible root cause", "No solid evidence", "Weak corrective actions"],
+    "acc_yes_h": "Our approach",
+    "acc_yes": ["Complete facts, clearly structured", "Root cause on two to three levels, because defects rarely have one cause", "Evidence from the plant: data, photos, measurements", "Actions that address the root cause and demonstrably work"],
+    "process": [
+        ("Briefing", "Short call about supplier, problem and goal."),
+        ("On site", "We look at process and product in the plant."),
+        ("Root cause", "Multi-level analysis, backed by evidence."),
+        ("Alignment", "Clear communication between plant and you."),
+        ("Report", "Fast, clear and in your language."),
+    ],
+})
+EN["benefits"][3] = ("Analyses that convince", "Root cause on several levels, backed by evidence and accepted by the customer.")
+
+FR.update({
+    "hero_sub": "Audits fournisseurs, analyses de causes solides et communication claire entre votre siège et l'usine. Germanophone, rapide et techniquement fondé.",
+    "hero_g": {"de": "Allemagne", "de_s": "Votre siège", "tn": "Tunisie", "tn_s": "Votre fournisseur",
+               "card": "Analyse des causes", "sub": "Fournisseur en Tunisie · rapport en allemand ou français",
+               "lv": [("Niveau 1", "Pourquoi le défaut est-il apparu ?"), ("Niveau 2", "Pourquoi n'a-t-il pas été détecté ?"), ("Niveau 3", "Pourquoi le système l'a-t-il permis ?")],
+               "foot": "Acceptée par le client"},
+    "services": [
+        ("Service principal", "Audit et suivi fournisseurs",
+         "Vos yeux sur le terrain : nous voyons ce qui manque au rapport et assurons une communication claire entre votre siège et l'usine.",
+         ["Audits process et fournisseurs sur site", "Circuits de communication clairs entre siège, usine et fournisseur",
+          "Analyse des causes sur plusieurs niveaux : apparition, non-détection, système", "Des preuves solides plutôt que des suppositions",
+          "Vérification sur site que les actions sont réellement efficaces", "Rapport rapide et clair"]),
+        ("Quand ça compte", "Démarrages, modifications produit et crises",
+         "Là où notre intervention fait la plus grande différence.",
+         ["Accompagnement des nouveaux démarrages et modifications produit", "Présence rapide en cas de défauts série et d'escalades",
+          "Confinement pour protéger votre client", "Rétablissement de la communication entre usine et client"]),
+        ("Sur demande", "Renfort spécialisé",
+         "Quand votre fournisseur a besoin d'un appui supplémentaire.",
+         ["Mise à disposition de 2 à 3 ingénieurs spécialisés", "Spécialité assemblage, sertissage, soudage par ultrasons",
+          "Appui aux rapports 8D pour qu'ils soient acceptés par les clients allemands", "Formation de l'équipe locale"]),
+    ],
+    "acc_h": "Des analyses acceptées par les clients allemands",
+    "acc_intro": "De nombreuses analyses et rapports 8D d'usines sont rejetés par les clients allemands. Les nôtres sont acceptés dans la grande majorité des cas, car nous connaissons leurs attentes.",
+    "acc_no_h": "Motifs de rejet fréquents",
+    "acc_no": ["Informations manquantes", "Pas de cause racine crédible", "Pas de preuves solides", "Actions correctives faibles"],
+    "acc_yes_h": "Notre approche",
+    "acc_yes": ["Des faits complets, clairement structurés", "La cause sur deux à trois niveaux, car un défaut a rarement une seule cause", "Des preuves de l'usine : données, photos, mesures", "Des actions qui traitent la cause et prouvent leur efficacité"],
+    "process": [
+        ("Briefing", "Échange court sur le fournisseur, le problème et l'objectif."),
+        ("Sur site", "Nous examinons process et produit en usine."),
+        ("Cause racine", "Analyse sur plusieurs niveaux, avec preuves."),
+        ("Coordination", "Communication claire entre l'usine et vous."),
+        ("Rapport", "Rapide, clair et dans votre langue."),
+    ],
+})
+FR["benefits"][3] = ("Des analyses qui convainquent", "La cause sur plusieurs niveaux, prouvée et acceptée par le client.")
+
+
+# ---------- Ruf explizit auf der Startseite ----------
+DE["rep_h"] = "Ein Ruf, der Türen öffnet"
+DE["rep_p"] = "Über viele Jahre habe ich mit hoch angesehenen deutschen Premium-OEMs und Tier-1-Zulieferern zusammengearbeitet. Bei diesen Kunden genieße ich einen ausgezeichneten Ruf, und viele Entscheider kennen mich persönlich. Dieses Vertrauen bringe ich in jedes Mandat ein: Ihr Lieferant hat mit jemandem zu tun, dessen Analysen auf Kundenseite gehört werden."
+DE["rep_note"] = "Kundennamen nennen wir aus Diskretion nicht öffentlich. Referenzen erhalten Sie gern auf Anfrage."
+EN["rep_h"] = "A reputation that opens doors"
+EN["rep_p"] = "For many years I have worked with highly regarded German premium OEMs and tier-1 suppliers. I have an excellent reputation with these customers, and many decision-makers know me personally. I bring this trust to every assignment: your supplier deals with someone whose analyses are heard on the customer side."
+EN["rep_note"] = "For reasons of discretion we do not name clients publicly. References are available on request."
+FR["rep_h"] = "Une réputation qui ouvre des portes"
+FR["rep_p"] = "Depuis de nombreuses années, je travaille avec des constructeurs premium allemands et des équipementiers de rang 1 très réputés. Je bénéficie auprès d'eux d'une excellente réputation, et de nombreux décideurs me connaissent personnellement. J'apporte cette confiance à chaque mission : votre fournisseur a affaire à quelqu'un dont les analyses sont écoutées côté client."
+FR["rep_note"] = "Par discrétion, nous ne citons pas nos clients publiquement. Références disponibles sur demande."
