@@ -841,3 +841,18 @@ EN["rep_note"] = "For reasons of discretion we do not name clients publicly. Ref
 FR["rep_h"] = "Une réputation qui ouvre des portes"
 FR["rep_p"] = "Depuis de nombreuses années, je travaille avec des constructeurs premium allemands et des équipementiers de rang 1 très réputés. Je bénéficie auprès d'eux d'une excellente réputation, et de nombreux décideurs me connaissent personnellement. J'apporte cette confiance à chaque mission : votre fournisseur a affaire à quelqu'un dont les analyses sont écoutées côté client."
 FR["rep_note"] = "Par discrétion, nous ne citons pas nos clients publiquement. Références disponibles sur demande."
+
+
+# ---------- Präzise Erfahrungsangaben, Hinweis zur Zertifizierung ----------
+DE["facts"][0] = ("10+", "Jahre mit deutschen Unternehmen")
+EN["facts"][0] = ("10+", "years with German companies")
+FR["facts"][0] = ("10+", "ans avec des entreprises allemandes")
+DE["bg_headline"] = "Gründer · B.Eng. Automatisierungstechnik (THM) · über 10 Jahre mit deutschen Unternehmen, davon über 5 Jahre im Qualitätsmanagement der Automobilindustrie"
+EN["bg_headline"] = "Founder · B.Eng. Automation Engineering (THM, Germany) · 10+ years with German companies, including 5+ years in automotive quality management"
+FR["bg_headline"] = "Fondateur · Bachelor of Engineering en automatisation (THM, Allemagne) · plus de 10 ans avec des entreprises allemandes, dont plus de 5 ans en management de la qualité automobile"
+DE["bg_stats"][0] = ("5+ Jahre", "Qualitätsmanagement in der Automobilindustrie, seit 2023 in einer QA-Management-Funktion")
+EN["bg_stats"][0] = ("5+ years", "quality management in the automotive industry, in a QA management role since 2023")
+FR["bg_stats"][0] = ("5+ ans", "management de la qualité dans l'automobile, dont une fonction de QA Manager depuis 2023")
+DE["cert_note"] = "Wir unterstützen Unternehmen bei Aufbau, Verbesserung und Auditvorbereitung ihrer Managementsysteme nach ISO 9001 und IATF 16949. Die Zertifizierung erfolgt ausschließlich durch eine unabhängige Zertifizierungsstelle."
+EN["cert_note"] = "We support companies in setting up, improving and preparing their ISO 9001 and IATF 16949 management systems for audits. Certification is carried out exclusively by an independent certification body."
+FR["cert_note"] = "Nous accompagnons les entreprises dans la mise en place, l'amélioration et la préparation aux audits de leurs systèmes de management ISO 9001 et IATF 16949. La certification est réalisée exclusivement par un organisme de certification indépendant."

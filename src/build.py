@@ -288,6 +288,7 @@ def page(t):
  <ol class="steps">{steps}</ol>
  <div class="band"><h2>{e(t["conf_h"])}</h2><p>{e(t["conf_p"])}</p><p style="margin-top:10px">{e(t["conf_p2"])}</p></div>
  <p class="note">{e(t["price_note"])}</p>
+ <p class="note" style="margin-top:6px">{e(t["cert_note"])}</p>
  <p style="margin-top:18px"><a class="btn btn-p" href="#kontakt">{e(t["cta"])}</a></p>
 </div></section>
 
