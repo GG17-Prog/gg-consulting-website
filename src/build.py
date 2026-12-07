@@ -190,6 +190,7 @@ def page(t):
         f'<article class="card{" main" if n == 0 else ""}"><span class="badge">{e(b)}</span><h3>{e(h)}</h3><p>{e(p)}</p>{li_check(items)}</article>'
         for n, (b, h, p, items) in enumerate(t["services"]))
     steps = "".join(f"<li><b>{e(a)}</b><span>{e(b)}</span></li>" for a, b in t["process"])
+    deliv = "".join(f'<div class="card"><h3>{e(a)}</h3><p>{e(b)}</p></div>' for a, b in t["deliv"])
     timeline = "".join(
         f'<li><div class="when">{e(w)}</div><h3>{e(h)}</h3>'
         + (f'<p class="org">{e(o)}</p>' if o else '')
@@ -286,6 +287,8 @@ def page(t):
  <div class="grid g2 acc"><div class="card no"><h3>{e(t["acc_no_h"])}</h3><ul>{acc_no}</ul></div><div class="card main yes"><h3>{e(t["acc_yes_h"])}</h3>{li_check(t["acc_yes"])}</div></div>
  <h2 class="sub">{e(t["process_h"])}</h2>
  <ol class="steps">{steps}</ol>
+ <h2 class="sub">{e(t["deliv_h"])}</h2>
+ <div class="grid g3">{deliv}</div>
  <div class="band"><h2>{e(t["conf_h"])}</h2><p>{e(t["conf_p"])}</p><p style="margin-top:10px">{e(t["conf_p2"])}</p></div>
  <p class="note">{e(t["price_note"])}</p>
  <p class="note" style="margin-top:6px">{e(t["cert_note"])}</p>
