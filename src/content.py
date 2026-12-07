@@ -891,21 +891,15 @@ FR["conf_p2"] = "C'est pourquoi nous ne citons aucun client publiquement et n'ut
 
 DE["services"][2] = ("Auf Anfrage", "Fachliche Verstärkung",
     "Wenn Ihr Lieferant zusätzliche Unterstützung braucht.",
-    ["Projektteam aus erfahrenen Fachingenieuren unseres Partnernetzwerks, befristet und mit festem Leistungsumfang",
-     "Fachliche Leitung und Ergebnisverantwortung bei uns",
-     "Schwerpunkt Montage, Crimpen, Ultraschallschweißen",
+    ["Schwerpunkt Montage, Crimpen, Ultraschallschweißen",
      "Unterstützung bei 8D-Berichten nach den Anforderungen deutscher Kunden", "Einarbeitung des lokalen Teams"])
 EN["services"][2] = ("On request", "Specialist reinforcement",
     "When your supplier needs extra support.",
-    ["Project team of experienced specialist engineers from our partner network, time-limited and with a defined scope",
-     "Technical lead and responsibility for results stay with us",
-     "Focus on assembly, crimping, ultrasonic welding",
+    ["Focus on assembly, crimping, ultrasonic welding",
      "Support with 8D reports to German customer requirements", "Training of the local team"])
 FR["services"][2] = ("Sur demande", "Renfort spécialisé",
     "Quand votre fournisseur a besoin d'un appui supplémentaire.",
-    ["Équipe projet d'ingénieurs spécialisés de notre réseau de partenaires, pour une durée et un périmètre définis",
-     "Pilotage technique et responsabilité des résultats assurés par nous",
-     "Spécialité assemblage, sertissage, soudage par ultrasons",
+    ["Spécialité assemblage, sertissage, soudage par ultrasons",
      "Appui aux rapports 8D selon les exigences des clients allemands", "Formation de l'équipe locale"])
 
 DE["deliv_h"] = "Was Sie von uns erhalten"
