@@ -856,3 +856,74 @@ FR["bg_stats"][0] = ("5+ ans", "management de la qualité dans l'automobile, don
 DE["cert_note"] = "Wir unterstützen Unternehmen bei Aufbau, Verbesserung und Auditvorbereitung ihrer Managementsysteme nach ISO 9001 und IATF 16949. Die Zertifizierung erfolgt ausschließlich durch eine unabhängige Zertifizierungsstelle."
 EN["cert_note"] = "We support companies in setting up, improving and preparing their ISO 9001 and IATF 16949 management systems for audits. Certification is carried out exclusively by an independent certification body."
 FR["cert_note"] = "Nous accompagnons les entreprises dans la mise en place, l'amélioration et la préparation aux audits de leurs systèmes de management ISO 9001 et IATF 16949. La certification est réalisée exclusivement par un organisme de certification indépendant."
+
+
+# ---------- Glaubwürdigkeit: Methode statt Annahmequote, Erfahrung statt Ruf, Projektteam, Ergebnisse ----------
+DE["hero_g"]["foot"] = "Belegt und nachvollziehbar"
+EN["hero_g"]["foot"] = "Evidence-based and traceable"
+FR["hero_g"]["foot"] = "Prouvée et traçable"
+
+DE["acc_intro"] = "Viele Analysen und 8D-Berichte aus Werken werden vom deutschen Kunden zurückgewiesen, meist aus denselben Gründen. Wir liefern strukturierte Ursachenanalysen mit nachvollziehbaren Belegen, belastbaren Korrekturmaßnahmen und klarer Wirksamkeitsprüfung, ausgerichtet an den Anforderungen deutscher OEMs und Tier-1-Kunden."
+EN["acc_intro"] = "Many analyses and 8D reports from plants are rejected by German customers, usually for the same reasons. We deliver structured root cause analyses with traceable evidence, robust corrective actions and a clear effectiveness check, aligned with the requirements of German OEMs and tier-1 customers."
+FR["acc_h"] = "Des analyses conçues pour les exigences des clients allemands"
+FR["acc_intro"] = "De nombreuses analyses et rapports 8D d'usines sont refusés par les clients allemands, le plus souvent pour les mêmes raisons. Nous livrons des analyses de causes structurées, avec des preuves traçables, des actions correctives solides et une vérification claire de leur efficacité, alignées sur les exigences des constructeurs allemands et des équipementiers de rang 1."
+
+DE["benefits"][3] = ("Analysen, die überzeugen", "Ursache auf mehreren Ebenen, mit Belegen aus dem Werk und nachvollziehbar für Ihren Kunden.")
+EN["benefits"][3] = ("Analyses that convince", "Root cause on several levels, with evidence from the plant and traceable for your customer.")
+FR["benefits"][3] = ("Des analyses qui convainquent", "La cause sur plusieurs niveaux, avec des preuves de l'usine et traçable pour votre client.")
+DE["benefits"][2] = ("Messbare Ziele", "Jede Maßnahme mit Kennzahl: ppm, Reklamationen, Non-Quality-Kosten.")
+EN["benefits"][2] = ("Measurable targets", "Every action tied to a metric: ppm, complaints, cost of non-quality.")
+FR["benefits"][2] = ("Des objectifs mesurables", "Chaque action reliée à un indicateur : ppm, réclamations, coûts de non-qualité.")
+
+DE["rep_h"] = "Erfahrung auf Kundenseite"
+DE["rep_p"] = "Durch meine bisherige Tätigkeit im Automotive-Qualitätsmanagement, darunter mehrere Jahre als direkte Schnittstelle zu deutschen Premium-OEMs und Tier-1-Zulieferern, kenne ich deren Erwartungen aus erster Hand. Ich weiß, welche Fragen ein Kunden-Qualitätsingenieur stellt und welche Nachweise er sehen will. Diese Erfahrung bringe ich in jedes Mandat ein."
+DE["rep_note"] = "Die genannte Erfahrung stammt aus meiner früheren Anstellung. Kundennamen nennen wir aus Diskretion nicht öffentlich; berufliche Referenzen erhalten Sie gern auf Anfrage."
+EN["rep_h"] = "Experience from the customer side"
+EN["rep_p"] = "Through my previous work in automotive quality management, including several years as the direct interface to German premium OEMs and tier-1 suppliers, I know their expectations first-hand. I know what questions a customer quality engineer asks and what evidence they want to see. I bring this experience to every assignment."
+EN["rep_note"] = "This experience comes from my previous employment. For reasons of discretion we do not name clients publicly; professional references are available on request."
+FR["rep_h"] = "L'expérience du côté client"
+FR["rep_p"] = "Grâce à mon parcours en management de la qualité automobile, dont plusieurs années comme interface directe avec des constructeurs premium allemands et des équipementiers de rang 1, je connais leurs attentes de l'intérieur. Je sais quelles questions pose un ingénieur qualité client et quelles preuves il attend. J'apporte cette expérience à chaque mission."
+FR["rep_note"] = "Cette expérience provient de mes fonctions précédentes. Par discrétion, nous ne citons pas de clients publiquement ; des références professionnelles sont disponibles sur demande."
+
+DE["conf_p2"] = "Deshalb nennen wir keine Kundennamen öffentlich und verwenden keine Unterlagen, Daten oder Fotos früherer Arbeitgeber oder ihrer Kunden. Berufliche Referenzen erhalten Sie gern auf Anfrage."
+EN["conf_p2"] = "That is why we never name clients publicly and never use documents, data or photos belonging to former employers or their customers. Professional references are available on request."
+FR["conf_p2"] = "C'est pourquoi nous ne citons aucun client publiquement et n'utilisons aucun document, donnée ou photo appartenant à d'anciens employeurs ou à leurs clients. Des références professionnelles sont disponibles sur demande."
+
+DE["services"][2] = ("Auf Anfrage", "Fachliche Verstärkung",
+    "Wenn Ihr Lieferant zusätzliche Unterstützung braucht.",
+    ["Schwerpunkt Montage, Crimpen, Ultraschallschweißen",
+     "Unterstützung bei 8D-Berichten nach den Anforderungen deutscher Kunden", "Einarbeitung des lokalen Teams"])
+EN["services"][2] = ("On request", "Specialist reinforcement",
+    "When your supplier needs extra support.",
+    ["Focus on assembly, crimping, ultrasonic welding",
+     "Support with 8D reports to German customer requirements", "Training of the local team"])
+FR["services"][2] = ("Sur demande", "Renfort spécialisé",
+    "Quand votre fournisseur a besoin d'un appui supplémentaire.",
+    ["Spécialité assemblage, sertissage, soudage par ultrasons",
+     "Appui aux rapports 8D selon les exigences des clients allemands", "Formation de l'équipe locale"])
+
+DE["deliv_h"] = "Was Sie von uns erhalten"
+DE["deliv"] = [("Auditbericht", "Befunde mit Belegen, Abweichungen und Risikobewertung."),
+               ("Ursachenanalyse", "Entstehung, Nichtentdeckung und Systemursache, belegt mit Daten, Fotos und Messungen."),
+               ("Maßnahmenplan", "Maßnahmen mit Verantwortlichen und Terminen."),
+               ("Wirksamkeitsnachweis", "Prüfung vor Ort, ob die Maßnahmen greifen."),
+               ("Management Summary", "Kurzfassung auf Deutsch für Ihre Entscheider.")]
+EN["deliv_h"] = "What you receive"
+EN["deliv"] = [("Audit report", "Findings with evidence, deviations and risk assessment."),
+               ("Root cause analysis", "Occurrence, non-detection and system cause, backed by data, photos and measurements."),
+               ("Action plan", "Actions with owners and deadlines."),
+               ("Effectiveness check", "On-site verification that the actions work."),
+               ("Management summary", "Short summary in German or English for your decision-makers.")]
+FR["deliv_h"] = "Ce que vous recevez"
+FR["deliv"] = [("Rapport d'audit", "Constats avec preuves, écarts et évaluation des risques."),
+               ("Analyse des causes", "Apparition, non-détection et cause système, avec données, photos et mesures."),
+               ("Plan d'actions", "Actions avec responsables et échéances."),
+               ("Preuve d'efficacité", "Vérification sur site que les actions sont efficaces."),
+               ("Synthèse de direction", "Résumé en allemand ou en français pour vos décideurs.")]
+
+DE["projects"][0] = ("In Weiterentwicklung", "Kabelbaum-QA: ML-basierte Fehlererkennung",
+    "Eigenentwicklung, bereits in einem Werk erprobt und derzeit in Weiterentwicklung. Ziel: Prüfprotokolle elektrischer Kabelbaum-Prüftische auswerten. Ein Machine-Learning-Modell soll jeden Prüfling als OK, Risiko oder NOK einstufen, wiederkehrende Fehlerbilder wie Unterbrechung, Kurzschluss oder fehlende Komponenten erkennen und echte Produktfehler von Prüftisch-Problemen wie verschlissenen Prüfnadeln unterscheiden. Die Software ist für den lokalen Betrieb im Werk ausgelegt, ohne Cloud: Produktionsdaten bleiben im Haus.")
+EN["projects"][0] = ("Further development", "Wire harness QA: ML-based defect detection",
+    "In-house development, already tested in a plant and currently being further developed. Goal: analyse test reports from electrical wire harness test benches. A machine learning model is designed to classify every unit as OK, risk or NOK, detect recurring fault patterns such as opens, shorts or missing components, and separate genuine product defects from test bench issues such as worn test pins. The software is designed to run locally in the plant, without the cloud: production data stays in-house.")
+FR["projects"][0] = ("En amélioration", "QA faisceaux : détection de défauts par ML",
+    "Développement interne, déjà testé en usine et actuellement en phase d'amélioration. Objectif : analyser les rapports des bancs de test électrique de faisceaux. Un modèle d'apprentissage automatique doit classer chaque pièce en OK, risque ou NOK, détecter les défauts récurrents comme les circuits ouverts, courts-circuits ou composants absents, et distinguer les vrais défauts produit des problèmes de banc comme des pointes de test usées. Le logiciel est conçu pour fonctionner en local dans l'usine, sans cloud : les données de production restent chez vous.")
